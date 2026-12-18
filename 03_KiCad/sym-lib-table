@@ -1,3 +1,4 @@
 (sym_lib_table
-  (lib (name "PMS")(type "KiCad")(uri "${KIPRJMOD}/PMS.kicad_sym")(options "")(descr "PMS custom"))
+	(version 7)
+	(lib (name "pmsDsp") (type "KiCad") (uri "${KIPRJMOD}/pmsDsp.kicad_sym") (options "") (descr "DualESS PMS project symbols"))
 )

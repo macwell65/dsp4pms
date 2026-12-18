@@ -12,7 +12,7 @@
 		(comment 1 "Generated from design.py (wired layout)")
 	)
 	(lib_symbols
-		(symbol "74xGxx:74LVC1G08"
+		(symbol "pmsDsp:74LVC1G08"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -213,7 +213,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Amplifier_Operational:TLV9061xDBV"
+		(symbol "pmsDsp:TLV9061xDBV"
 			(pin_names
 				(offset 0.127)
 			)
@@ -244,7 +244,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(property "Footprint" "pmsDsp:SOT-23-5"
 				(at -15.24 -19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -408,7 +408,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x02"
+		(symbol "pmsDsp:Conn_01x02"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -566,7 +566,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x03"
+		(symbol "pmsDsp:Conn_01x03"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -753,7 +753,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x06"
+		(symbol "pmsDsp:Conn_01x06"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1027,7 +1027,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_02x10_Odd_Even"
+		(symbol "pmsDsp:Conn_02x10_Odd_Even"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1707,7 +1707,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C"
+		(symbol "pmsDsp:C"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1862,7 +1862,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_Schottky"
+		(symbol "pmsDsp:D_Schottky"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2028,7 +2028,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R"
+		(symbol "pmsDsp:R"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2168,7 +2168,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Thermistor_NTC"
+		(symbol "pmsDsp:Thermistor_NTC"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2441,7 +2441,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Supervisor:MAX6369"
+		(symbol "pmsDsp:MAX6369"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2467,7 +2467,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-8"
+			(property "Footprint" "pmsDsp:SOT-23-8"
 				(at 16.51 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2684,7 +2684,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+24V"
+		(symbol "pmsDsp:+24V"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -2820,7 +2820,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3V3"
+		(symbol "pmsDsp:+3V3"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -2956,7 +2956,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
+		(symbol "pmsDsp:+5V"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -3092,7 +3092,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:GND"
+		(symbol "pmsDsp:GND"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -6959,7 +6959,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 40.64 190.5 0)
 		(unit 1)
 		(body_style 1)
@@ -7035,7 +7035,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 223.52 33.02 90)
 		(unit 1)
 		(body_style 1)
@@ -7111,7 +7111,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 68.58 274.32 0)
 		(unit 1)
 		(body_style 1)
@@ -7187,7 +7187,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 91.44 35.56 90)
 		(unit 1)
 		(body_style 1)
@@ -7263,7 +7263,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 226.06 254 0)
 		(unit 1)
 		(body_style 1)
@@ -7339,7 +7339,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "pmsDsp:+5V")
 		(at 124.46 264.16 180)
 		(unit 1)
 		(body_style 1)
@@ -7415,7 +7415,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 236.22 257.81 0)
 		(unit 1)
 		(body_style 1)
@@ -7447,7 +7447,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 236.22 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -7506,7 +7506,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 274.32 261.62 0)
 		(unit 1)
 		(body_style 1)
@@ -7582,7 +7582,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 347.98 170.18 0)
 		(unit 1)
 		(body_style 1)
@@ -7658,7 +7658,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Supervisor:MAX6369")
+		(lib_id "pmsDsp:MAX6369")
 		(at 68.58 182.88 0)
 		(unit 1)
 		(body_style 1)
@@ -7688,7 +7688,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-8"
+		(property "Footprint" "pmsDsp:SOT-23-8"
 			(at 68.58 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -7765,7 +7765,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:TLV9061xDBV")
+		(lib_id "pmsDsp:TLV9061xDBV")
 		(at 172.72 177.8 0)
 		(unit 1)
 		(body_style 1)
@@ -7795,7 +7795,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "pmsDsp:SOT-23-5"
 			(at 172.72 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7863,7 +7863,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 226.06 261.62 0)
 		(unit 1)
 		(body_style 1)
@@ -7939,7 +7939,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 30.48 190.5 180)
 		(unit 1)
 		(body_style 1)
@@ -8015,7 +8015,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 360.68 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -8091,7 +8091,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 96.52 85.09 180)
 		(unit 1)
 		(body_style 1)
@@ -8123,7 +8123,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 96.52 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8182,7 +8182,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 246.38 261.62 0)
 		(unit 1)
 		(body_style 1)
@@ -8258,7 +8258,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 264.16 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -8334,7 +8334,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 226.06 257.81 0)
 		(unit 1)
 		(body_style 1)
@@ -8366,7 +8366,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 226.06 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -8425,7 +8425,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 116.84 85.09 0)
 		(unit 1)
 		(body_style 1)
@@ -8457,7 +8457,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 116.84 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8516,7 +8516,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 106.68 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -8592,7 +8592,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 274.32 254 0)
 		(unit 1)
 		(body_style 1)
@@ -8668,7 +8668,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 233.68 86.36 180)
 		(unit 1)
 		(body_style 1)
@@ -8744,7 +8744,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
+		(lib_id "pmsDsp:Conn_01x03")
 		(at 198.12 256.54 0)
 		(unit 1)
 		(body_style 1)
@@ -8774,7 +8774,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "pmsDsp:PinHeader_1x03_P2.54mm_Vertical"
 			(at 198.12 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -8846,7 +8846,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 347.98 190.5 0)
 		(unit 1)
 		(body_style 1)
@@ -8922,7 +8922,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 154.94 71.12 180)
 		(unit 1)
 		(body_style 1)
@@ -8998,7 +8998,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x10_Odd_Even")
+		(lib_id "pmsDsp:Conn_02x10_Odd_Even")
 		(at 66.04 137.16 0)
 		(unit 1)
 		(body_style 1)
@@ -9028,7 +9028,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical"
+		(property "Footprint" "pmsDsp:PinHeader_2x10_P2.54mm_Vertical"
 			(at 66.04 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -9151,7 +9151,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 68.58 195.58 0)
 		(unit 1)
 		(body_style 1)
@@ -9227,7 +9227,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 236.22 261.62 0)
 		(unit 1)
 		(body_style 1)
@@ -9303,7 +9303,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 43.18 154.94 180)
 		(unit 1)
 		(body_style 1)
@@ -9379,7 +9379,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 68.58 170.18 0)
 		(unit 1)
 		(body_style 1)
@@ -9455,7 +9455,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 233.68 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -9531,7 +9531,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x10_Odd_Even")
+		(lib_id "pmsDsp:Conn_02x10_Odd_Even")
 		(at 322.58 43.18 0)
 		(unit 1)
 		(body_style 1)
@@ -9561,7 +9561,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical"
+		(property "Footprint" "pmsDsp:PinHeader_2x10_P2.54mm_Vertical"
 			(at 322.58 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9684,7 +9684,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x10_Odd_Even")
+		(lib_id "pmsDsp:Conn_02x10_Odd_Even")
 		(at 66.04 40.64 0)
 		(unit 1)
 		(body_style 1)
@@ -9714,7 +9714,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical"
+		(property "Footprint" "pmsDsp:PinHeader_2x10_P2.54mm_Vertical"
 			(at 66.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -9837,7 +9837,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 182.88 264.16 270)
 		(unit 1)
 		(body_style 1)
@@ -9913,7 +9913,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 284.48 254 0)
 		(unit 1)
 		(body_style 1)
@@ -9989,7 +9989,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 121.92 152.4 270)
 		(unit 1)
 		(body_style 1)
@@ -10065,7 +10065,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 30.48 227.33 180)
 		(unit 1)
 		(body_style 1)
@@ -10097,7 +10097,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 30.48 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -10156,7 +10156,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 170.18 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -10232,7 +10232,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 30.48 207.01 180)
 		(unit 1)
 		(body_style 1)
@@ -10264,7 +10264,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 30.48 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -10323,7 +10323,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 40.64 231.14 0)
 		(unit 1)
 		(body_style 1)
@@ -10399,7 +10399,7 @@
 		)
 	)
 	(symbol
-		(lib_id "74xGxx:74LVC1G08")
+		(lib_id "pmsDsp:74LVC1G08")
 		(at 347.98 180.34 0)
 		(unit 1)
 		(body_style 1)
@@ -10429,7 +10429,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "pmsDsp:SOT-23-5"
 			(at 347.98 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10497,7 +10497,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 106.68 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -10573,7 +10573,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 93.98 181.61 180)
 		(unit 1)
 		(body_style 1)
@@ -10605,7 +10605,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 93.98 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -10664,7 +10664,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Thermistor_NTC")
+		(lib_id "pmsDsp:Thermistor_NTC")
 		(at 106.68 85.09 0)
 		(unit 1)
 		(body_style 1)
@@ -10696,7 +10696,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 106.68 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -10755,7 +10755,7 @@
 		)
 	)
 	(symbol
-		(lib_id "74xGxx:74LVC1G08")
+		(lib_id "pmsDsp:74LVC1G08")
 		(at 68.58 264.16 0)
 		(unit 1)
 		(body_style 1)
@@ -10785,7 +10785,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "pmsDsp:SOT-23-5"
 			(at 68.58 264.16 0)
 			(hide yes)
 			(show_name no)
@@ -10853,7 +10853,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 138.43 180.34 270)
 		(unit 1)
 		(body_style 1)
@@ -10883,7 +10883,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 138.43 180.34 270)
 			(hide yes)
 			(show_name no)
@@ -10942,7 +10942,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 233.68 82.55 180)
 		(unit 1)
 		(body_style 1)
@@ -10974,7 +10974,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 233.68 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11033,7 +11033,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 246.38 254 0)
 		(unit 1)
 		(body_style 1)
@@ -11109,7 +11109,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 232.41 180.34 270)
 		(unit 1)
 		(body_style 1)
@@ -11139,7 +11139,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 232.41 180.34 270)
 			(hide yes)
 			(show_name no)
@@ -11198,7 +11198,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 284.48 257.81 0)
 		(unit 1)
 		(body_style 1)
@@ -11230,7 +11230,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 284.48 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -11289,7 +11289,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 81.28 129.54 90)
 		(unit 1)
 		(body_style 1)
@@ -11365,7 +11365,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 96.52 88.9 180)
 		(unit 1)
 		(body_style 1)
@@ -11441,7 +11441,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 96.52 64.77 180)
 		(unit 1)
 		(body_style 1)
@@ -11473,7 +11473,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 96.52 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11532,7 +11532,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x06")
+		(lib_id "pmsDsp:Conn_01x06")
 		(at 144.78 132.08 0)
 		(unit 1)
 		(body_style 1)
@@ -11562,7 +11562,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+		(property "Footprint" "pmsDsp:PinHeader_1x06_P2.54mm_Vertical"
 			(at 144.78 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11643,7 +11643,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 284.48 261.62 0)
 		(unit 1)
 		(body_style 1)
@@ -11719,7 +11719,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 38.1 80.01 180)
 		(unit 1)
 		(body_style 1)
@@ -11751,7 +11751,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 38.1 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11810,7 +11810,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 274.32 257.81 0)
 		(unit 1)
 		(body_style 1)
@@ -11842,7 +11842,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 274.32 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -11901,7 +11901,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 116.84 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -11933,7 +11933,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 116.84 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11992,7 +11992,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 40.64 186.69 0)
 		(unit 1)
 		(body_style 1)
@@ -12024,7 +12024,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 40.64 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -12083,7 +12083,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 40.64 210.82 0)
 		(unit 1)
 		(body_style 1)
@@ -12159,7 +12159,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 40.64 207.01 0)
 		(unit 1)
 		(body_style 1)
@@ -12191,7 +12191,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 40.64 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -12250,7 +12250,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 236.22 254 0)
 		(unit 1)
 		(body_style 1)
@@ -12326,7 +12326,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 106.68 44.45 0)
 		(unit 1)
 		(body_style 1)
@@ -12358,7 +12358,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 106.68 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -12417,7 +12417,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 40.64 227.33 0)
 		(unit 1)
 		(body_style 1)
@@ -12449,7 +12449,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 40.64 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -12508,7 +12508,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 350.52 33.02 90)
 		(unit 1)
 		(body_style 1)
@@ -12584,7 +12584,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 30.48 210.82 180)
 		(unit 1)
 		(body_style 1)
@@ -12660,7 +12660,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
+		(lib_id "pmsDsp:+24V")
 		(at 96.52 48.26 180)
 		(unit 1)
 		(body_style 1)
@@ -12736,7 +12736,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x10_Odd_Even")
+		(lib_id "pmsDsp:Conn_02x10_Odd_Even")
 		(at 198.12 43.18 0)
 		(unit 1)
 		(body_style 1)
@@ -12766,7 +12766,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical"
+		(property "Footprint" "pmsDsp:PinHeader_2x10_P2.54mm_Vertical"
 			(at 198.12 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12889,7 +12889,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 246.38 257.81 0)
 		(unit 1)
 		(body_style 1)
@@ -12921,7 +12921,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 246.38 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -12980,7 +12980,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 106.68 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -13056,7 +13056,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 116.84 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -13132,7 +13132,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 93.98 185.42 180)
 		(unit 1)
 		(body_style 1)
@@ -13208,7 +13208,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 116.84 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -13284,7 +13284,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 96.52 44.45 180)
 		(unit 1)
 		(body_style 1)
@@ -13316,7 +13316,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 96.52 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -13375,7 +13375,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:TLV9061xDBV")
+		(lib_id "pmsDsp:TLV9061xDBV")
 		(at 266.7 177.8 0)
 		(unit 1)
 		(body_style 1)
@@ -13405,7 +13405,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "pmsDsp:SOT-23-5"
 			(at 266.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -13473,7 +13473,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 154.94 67.31 180)
 		(unit 1)
 		(body_style 1)
@@ -13505,7 +13505,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 154.94 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13564,7 +13564,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 38.1 63.5 180)
 		(unit 1)
 		(body_style 1)
@@ -13640,7 +13640,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky")
+		(lib_id "pmsDsp:D_Schottky")
 		(at 124.46 260.35 270)
 		(unit 1)
 		(body_style 1)
@@ -13672,7 +13672,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
+		(property "Footprint" "pmsDsp:D_SOD-323"
 			(at 124.46 260.35 270)
 			(hide yes)
 			(show_name no)
@@ -13731,7 +13731,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 280.67 68.58 90)
 		(unit 1)
 		(body_style 1)
@@ -13761,7 +13761,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 280.67 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -13820,7 +13820,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 30.48 186.69 180)
 		(unit 1)
 		(body_style 1)
@@ -13852,7 +13852,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 30.48 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -13911,7 +13911,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 43.18 151.13 180)
 		(unit 1)
 		(body_style 1)
@@ -13943,7 +13943,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 43.18 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -14002,7 +14002,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 30.48 231.14 180)
 		(unit 1)
 		(body_style 1)
@@ -14078,7 +14078,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 106.68 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -14110,7 +14110,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 106.68 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -14169,7 +14169,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 68.58 254 0)
 		(unit 1)
 		(body_style 1)
@@ -14245,7 +14245,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 360.68 62.23 0)
 		(unit 1)
 		(body_style 1)
@@ -14277,7 +14277,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 360.68 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -14336,7 +14336,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "pmsDsp:+5V")
 		(at 96.52 68.58 180)
 		(unit 1)
 		(body_style 1)
@@ -14412,7 +14412,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
+		(lib_id "pmsDsp:Conn_01x02")
 		(at 142.24 256.54 0)
 		(unit 1)
 		(body_style 1)
@@ -14442,7 +14442,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "pmsDsp:PinHeader_1x02_P2.54mm_Vertical"
 			(at 142.24 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -14511,7 +14511,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 38.1 83.82 180)
 		(unit 1)
 		(body_style 1)
@@ -14587,7 +14587,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 170.18 170.18 0)
 		(unit 1)
 		(body_style 1)
@@ -14663,7 +14663,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 264.16 170.18 0)
 		(unit 1)
 		(body_style 1)
@@ -14739,7 +14739,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 38.1 59.69 180)
 		(unit 1)
 		(body_style 1)
@@ -14771,7 +14771,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 38.1 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -14830,7 +14830,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 116.84 44.45 0)
 		(unit 1)
 		(body_style 1)
@@ -14862,7 +14862,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 116.84 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -14921,7 +14921,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 116.84 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -14997,7 +14997,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "pmsDsp:R")
 		(at 233.68 59.69 0)
 		(unit 1)
 		(body_style 1)
@@ -15029,7 +15029,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "pmsDsp:R_0603_1608Metric"
 			(at 233.68 59.69 0)
 			(hide yes)
 			(show_name no)

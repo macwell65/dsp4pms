@@ -12,7 +12,7 @@
 		(comment 1 "Generated from design.py (wired layout)")
 	)
 	(lib_symbols
-		(symbol "Device:C"
+		(symbol "pmsDsp:C"
 			(pin_numbers
 				(hide yes)
 			)
@@ -167,7 +167,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Relay:G5Q-1A"
+		(symbol "pmsDsp:G5Q-1A"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -195,7 +195,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Relay_THT:Relay_SPST_Omron-G5Q-1A"
+			(property "Footprint" "pmsDsp:Relay_SPST_Omron-G5Q-1A"
 				(at 8.89 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -485,7 +485,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_Array:ULN2803A"
+		(symbol "pmsDsp:ULN2803A"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1035,7 +1035,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+24V"
+		(symbol "pmsDsp:+24V"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -1171,7 +1171,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3V3"
+		(symbol "pmsDsp:+3V3"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -1307,7 +1307,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:GND"
+		(symbol "pmsDsp:GND"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -2605,7 +2605,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 287.02 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -2637,7 +2637,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 287.02 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -2696,7 +2696,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 317.5 124.46 0)
 		(unit 1)
 		(body_style 1)
@@ -2772,7 +2772,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 327.66 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -2804,7 +2804,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 327.66 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -2863,7 +2863,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 317.5 132.08 0)
 		(unit 1)
 		(body_style 1)
@@ -2939,7 +2939,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 317.5 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -2971,7 +2971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 317.5 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3030,7 +3030,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 287.02 124.46 0)
 		(unit 1)
 		(body_style 1)
@@ -3106,7 +3106,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
+		(lib_id "pmsDsp:+24V")
 		(at 76.2 151.13 180)
 		(unit 1)
 		(body_style 1)
@@ -3182,7 +3182,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 355.6 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -3214,7 +3214,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 355.6 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3273,7 +3273,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 276.86 132.08 0)
 		(unit 1)
 		(body_style 1)
@@ -3349,7 +3349,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Relay:G5Q-1A")
+		(lib_id "pmsDsp:G5Q-1A")
 		(at 152.4 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -3379,7 +3379,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPST_Omron-G5Q-1A"
+		(property "Footprint" "pmsDsp:Relay_SPST_Omron-G5Q-1A"
 			(at 152.4 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -3454,7 +3454,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
+		(lib_id "pmsDsp:+24V")
 		(at 40.64 160.02 180)
 		(unit 1)
 		(body_style 1)
@@ -3530,7 +3530,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "pmsDsp:C")
 		(at 276.86 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -3562,7 +3562,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "pmsDsp:C_0603_1608Metric"
 			(at 276.86 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -3621,7 +3621,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
+		(lib_id "pmsDsp:+24V")
 		(at 134.62 52.07 270)
 		(unit 1)
 		(body_style 1)
@@ -3697,7 +3697,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 327.66 124.46 0)
 		(unit 1)
 		(body_style 1)
@@ -3773,7 +3773,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
+		(lib_id "pmsDsp:+24V")
 		(at 147.32 151.13 180)
 		(unit 1)
 		(body_style 1)
@@ -3849,7 +3849,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 99.06 77.47 0)
 		(unit 1)
 		(body_style 1)
@@ -3925,7 +3925,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Relay:G5Q-1A")
+		(lib_id "pmsDsp:G5Q-1A")
 		(at 45.72 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -3955,7 +3955,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPST_Omron-G5Q-1A"
+		(property "Footprint" "pmsDsp:Relay_SPST_Omron-G5Q-1A"
 			(at 45.72 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -4030,7 +4030,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Relay:G5Q-1A")
+		(lib_id "pmsDsp:G5Q-1A")
 		(at 81.28 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -4060,7 +4060,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPST_Omron-G5Q-1A"
+		(property "Footprint" "pmsDsp:Relay_SPST_Omron-G5Q-1A"
 			(at 81.28 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -4135,7 +4135,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "pmsDsp:+3V3")
 		(at 276.86 124.46 0)
 		(unit 1)
 		(body_style 1)
@@ -4211,7 +4211,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
+		(lib_id "pmsDsp:+24V")
 		(at 355.6 124.46 0)
 		(unit 1)
 		(body_style 1)
@@ -4287,7 +4287,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
+		(lib_id "pmsDsp:+24V")
 		(at 111.76 151.13 180)
 		(unit 1)
 		(body_style 1)
@@ -4363,7 +4363,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Relay:G5Q-1A")
+		(lib_id "pmsDsp:G5Q-1A")
 		(at 116.84 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -4393,7 +4393,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPST_Omron-G5Q-1A"
+		(property "Footprint" "pmsDsp:Relay_SPST_Omron-G5Q-1A"
 			(at 116.84 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -4468,7 +4468,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_Array:ULN2803A")
+		(lib_id "pmsDsp:ULN2803A")
 		(at 99.06 59.69 0)
 		(unit 1)
 		(body_style 1)
@@ -4498,7 +4498,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
+		(property "Footprint" "pmsDsp:SOIC-18W_7.5x11.6mm_P1.27mm"
 			(at 99.06 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4605,7 +4605,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 355.6 132.08 0)
 		(unit 1)
 		(body_style 1)
@@ -4681,7 +4681,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 287.02 132.08 0)
 		(unit 1)
 		(body_style 1)
@@ -4757,7 +4757,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "pmsDsp:GND")
 		(at 327.66 132.08 0)
 		(unit 1)
 		(body_style 1)
