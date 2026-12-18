@@ -1,0 +1,478 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "08cda78c-8bc6-4ff1-9224-849cea90accf")
+	(paper "A3")
+	(title_block
+		(title "DualESS PMS Carrier Rev0")
+		(date "2026-12-16")
+		(rev "0a")
+		(company "Synergy / EWP DualESS")
+	)
+	(lib_symbols)
+	(text "Metering 3x AMC131M03 | Comms 3x ISOW1044 + W5500 | Interlock: PCS_EN = GPIO AND WDOK -> K7/K8"
+		(exclude_from_sim no)
+		(at 25.4 30 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid "185e82bf-b2e3-4b54-9ded-24bf2749ee1a")
+	)
+	(text "MCU: TI LAUNCHXL-F28P65X on BoosterPack site1+2 (J101-J104), S4=UP"
+		(exclude_from_sim no)
+		(at 25.4 25 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid "58c02e00-67bd-4ea0-bc99-c57a0e135d57")
+	)
+	(text "Rev0a: hall sensors LEM HTR 300-SB x6 via pluggable 12P (+15 I 0V -15), +-15V TEN 6-2423WIN, grid input pluggable 4P R S T Earth"
+		(exclude_from_sim no)
+		(at 25.4 35 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid "d54e437b-222d-4f9d-b04f-dbb5bc8d056c")
+	)
+	(text "DualESS PMS Carrier Board Rev0  (all sheets A3, wired layout generated from design.py)"
+		(exclude_from_sim no)
+		(at 25.4 20 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid "ef6274bd-fcf3-43f5-b33a-4fa3fe1eabdb")
+	)
+	(sheet
+		(at 254 40.64)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "32ed5ad3-878c-4240-bc2a-f3f403ae4a6e")
+		(property "Sheetname" "METER 1/3"
+			(at 254 39.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "meter_1.kicad_sch"
+			(at 254 71.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 86.36)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3eb096fb-97c9-4094-8b4b-cf6accc798be")
+		(property "Sheetname" "COMM 2/2"
+			(at 177.8 85.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "comm_2.kicad_sch"
+			(at 177.8 117.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 330.2 40.64)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "610846ed-adbe-4536-bfe4-3df397f23e84")
+		(property "Sheetname" "METER 2/3"
+			(at 330.2 39.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "meter_2.kicad_sch"
+			(at 330.2 71.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 86.36)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7102f9fb-8e68-4d31-b7ba-5b28b77195f1")
+		(property "Sheetname" "COMM 1/2"
+			(at 101.6 85.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "comm_1.kicad_sch"
+			(at 101.6 117.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 330.2 86.36)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9f5770ad-8cfb-42bb-84ab-3b2b140b4530")
+		(property "Sheetname" "IO 2/2"
+			(at 330.2 85.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "io_2.kicad_sch"
+			(at 330.2 117.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 86.36)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a5bec149-4f49-47f3-8e6f-ed56c15d495a")
+		(property "Sheetname" "METER 3/3"
+			(at 25.4 85.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "meter_3.kicad_sch"
+			(at 25.4 117.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 254 86.36)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b0f62b64-79a9-44ea-ac61-9c490014fd8f")
+		(property "Sheetname" "IO 1/2"
+			(at 254 85.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "io_1.kicad_sch"
+			(at 254 117.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 40.64)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b91ac8b9-77cf-453f-b0dc-3f8d8ddc0c35")
+		(property "Sheetname" "MCU_IF 1/2"
+			(at 101.6 39.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu_if_1.kicad_sch"
+			(at 101.6 71.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 40.64)
+		(size 63.5 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e8251552-0201-47e1-be58-b4dbf8306a89")
+		(property "Sheetname" "POWER"
+			(at 25.4 39.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 25.4 71.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "PMS")(type "KiCad")(uri "${KIPRJMOD}/PMS.kicad_sym")(options "")(descr "PMS custom"))
+)
