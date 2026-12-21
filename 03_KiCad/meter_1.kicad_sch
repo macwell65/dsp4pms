@@ -2207,18 +2207,6 @@
 		)
 		(uuid "cad0497f-9f4c-4379-92f3-1afe94e71f3a")
 	)
-	(text "IL_R (Load HTR 300-SB): G=0.2 vs SENS_0V"
-		(exclude_from_sim no)
-		(at 203.2 157.48 0)
-		(effects
-			(font
-				(size 1.8 1.8)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "ce30768a-4972-4205-bb0f-b00a44efaead")
-	)
 	(text "AMC1 low-side / op-amp decoupling"
 		(exclude_from_sim no)
 		(at 25.4 139.7 0)
@@ -2262,12 +2250,6 @@
 		(uuid "0aee5424-0bb7-46a8-aa5c-1142b6388c2e")
 	)
 	(junction
-		(at 259.08 185.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "372cc3b4-a458-4e5c-aed7-648016ba201c")
-	)
-	(junction
 		(at 222.25 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2284,12 +2266,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5278223f-57f3-4627-80bf-f4e4a2e5a9f1")
-	)
-	(junction
-		(at 222.25 182.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "54b27101-b2fb-4a91-8f92-7631aab5eea1")
 	)
 	(junction
 		(at 259.08 63.5)
@@ -2328,34 +2304,10 @@
 		(uuid "8d9eda74-0ed7-435b-bd05-2f7dcdb08f4a")
 	)
 	(junction
-		(at 259.08 198.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8f368277-5b39-4e41-817b-598630c1d456")
-	)
-	(junction
-		(at 233.68 187.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "913792b1-3e74-437c-9e5f-ca41affa89fc")
-	)
-	(junction
-		(at 233.68 198.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "945fd155-baf1-4bd9-9307-bff8d6ad7589")
-	)
-	(junction
 		(at 222.25 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a157f39-b28b-4001-9ce2-9a0c22d34dd1")
-	)
-	(junction
-		(at 222.25 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9fdbdab2-6379-4ce0-8e96-a3f1843367e6")
 	)
 	(junction
 		(at 118.11 60.96)
@@ -2394,12 +2346,6 @@
 		(uuid "db4fd5a5-c9f7-4538-bb89-a46eb450fe17")
 	)
 	(junction
-		(at 271.78 185.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dbdf5f6b-66e9-445f-a3ed-73ec5ae9ccf5")
-	)
-	(junction
 		(at 233.68 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2417,25 +2363,9 @@
 		(color 0 0 0 0)
 		(uuid "f8ec676e-9d22-43a1-92f7-94948e75e718")
 	)
-	(junction
-		(at 232.41 182.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f9488d21-e1e6-4678-ab13-f1834c55434b")
-	)
 	(no_connect
 		(at 148.59 55.88)
 		(uuid "80439dcb-9f80-47b3-940f-49911e54fe21")
-	)
-	(wire
-		(pts
-			(xy 259.08 208.28) (xy 259.08 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01821ecb-4d49-4454-93a3-a4c39660662f")
 	)
 	(wire
 		(pts
@@ -2449,16 +2379,6 @@
 	)
 	(wire
 		(pts
-			(xy 254 185.42) (xy 259.08 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06f540fb-0b40-4fcf-9e59-a0939986293e")
-	)
-	(wire
-		(pts
 			(xy 233.68 76.2) (xy 233.68 86.36)
 		)
 		(stroke
@@ -2466,16 +2386,6 @@
 			(type default)
 		)
 		(uuid "08dba0d7-6485-493a-9c96-a1bb5f9b65dd")
-	)
-	(wire
-		(pts
-			(xy 219.71 187.96) (xy 233.68 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a0c2393-86d3-45d5-9538-d7bbca956ff1")
 	)
 	(wire
 		(pts
@@ -2559,16 +2469,6 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 182.88) (xy 222.25 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16c21248-6ce8-4836-8664-587fd5862b9d")
-	)
-	(wire
-		(pts
 			(xy 143.51 63.5) (xy 143.51 68.58)
 		)
 		(stroke
@@ -2576,16 +2476,6 @@
 			(type default)
 		)
 		(uuid "190de641-7cba-4f67-98c7-ac1c99fd8716")
-	)
-	(wire
-		(pts
-			(xy 259.08 198.12) (xy 259.08 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a7bfc1b-cb05-41a4-919f-0cdf32df857e")
 	)
 	(wire
 		(pts
@@ -2609,16 +2499,6 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 185.42) (xy 276.86 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e6fea1e-6f3f-496e-8b37-7000100d7cd0")
-	)
-	(wire
-		(pts
 			(xy 58.42 106.68) (xy 58.42 104.14)
 		)
 		(stroke
@@ -2636,26 +2516,6 @@
 			(type default)
 		)
 		(uuid "21a077d4-aca0-4768-a487-3ed5c585a8f8")
-	)
-	(wire
-		(pts
-			(xy 233.68 198.12) (xy 233.68 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22cb612b-c23c-425e-9390-b238fa26bdd1")
-	)
-	(wire
-		(pts
-			(xy 233.68 208.28) (xy 246.38 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26fecc9e-c2b7-43df-bbde-8995d73c9ce8")
 	)
 	(wire
 		(pts
@@ -2706,26 +2566,6 @@
 			(type default)
 		)
 		(uuid "2e5b8ba8-047e-4733-804b-3bde46ab84fd")
-	)
-	(wire
-		(pts
-			(xy 222.25 182.88) (xy 232.41 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30b2a502-501b-4f2e-af01-1cbcac0adcf7")
-	)
-	(wire
-		(pts
-			(xy 222.25 171.45) (xy 232.41 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "312272ab-c9ef-4649-9e77-7652bbc807a4")
 	)
 	(wire
 		(pts
@@ -2809,16 +2649,6 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 179.07) (xy 222.25 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b63f743-e8c5-4109-bd45-02ab48eb66d1")
-	)
-	(wire
-		(pts
 			(xy 353.06 172.72) (xy 353.06 162.56)
 		)
 		(stroke
@@ -2886,16 +2716,6 @@
 			(type default)
 		)
 		(uuid "43a4a1c2-c1c2-4350-bcad-c07bc75bf8f2")
-	)
-	(wire
-		(pts
-			(xy 233.68 187.96) (xy 238.76 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43cb3c49-8f1c-453b-97c5-494285edd03c")
 	)
 	(wire
 		(pts
@@ -2999,16 +2819,6 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 198.12) (xy 246.38 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4eab7b1c-00ff-4a73-9950-ce59adaba9a9")
-	)
-	(wire
-		(pts
 			(xy 148.59 66.04) (xy 143.51 66.04)
 		)
 		(stroke
@@ -3056,16 +2866,6 @@
 			(type default)
 		)
 		(uuid "574e2e3f-08c4-4435-9b6e-6d05f7385a5d")
-	)
-	(wire
-		(pts
-			(xy 254 208.28) (xy 259.08 208.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57599c91-92ba-469c-ac0b-23fe5b3d35dd")
 	)
 	(wire
 		(pts
@@ -3119,16 +2919,6 @@
 	)
 	(wire
 		(pts
-			(xy 254 198.12) (xy 259.08 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68b0cf6f-d034-4bc9-abcd-e8be1f239f37")
-	)
-	(wire
-		(pts
 			(xy 66.04 165.1) (xy 66.04 167.64)
 		)
 		(stroke
@@ -3179,16 +2969,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 185.42) (xy 271.78 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e3beb9e-e165-4fb0-b7e8-341191e23e59")
-	)
-	(wire
-		(pts
 			(xy 181.61 48.26) (xy 184.15 48.26)
 		)
 		(stroke
@@ -3226,16 +3006,6 @@
 			(type default)
 		)
 		(uuid "7c425645-c5a1-40bc-94e0-bb4620da135b")
-	)
-	(wire
-		(pts
-			(xy 233.68 187.96) (xy 233.68 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c9f26ba-1ff5-4555-847e-ea18af3afe2d")
 	)
 	(wire
 		(pts
@@ -3349,16 +3119,6 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 185.42) (xy 271.78 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f39842c-d33a-47d9-b5cb-18feb74e5cbb")
-	)
-	(wire
-		(pts
 			(xy 370.84 60.96) (xy 368.3 60.96)
 		)
 		(stroke
@@ -3386,16 +3146,6 @@
 			(type default)
 		)
 		(uuid "90c08512-b983-4c50-9d78-4d051bf857fe")
-	)
-	(wire
-		(pts
-			(xy 232.41 179.07) (xy 232.41 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91c60dfa-31d2-4acd-b849-9ce3c94d595f")
 	)
 	(wire
 		(pts
@@ -3639,16 +3389,6 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 187.96) (xy 207.01 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bbe21e00-f852-47a0-ad38-6158f1476bc0")
-	)
-	(wire
-		(pts
 			(xy 78.74 165.1) (xy 78.74 167.64)
 		)
 		(stroke
@@ -3676,16 +3416,6 @@
 			(type default)
 		)
 		(uuid "bda91df5-11de-4873-8de1-3c7f81907401")
-	)
-	(wire
-		(pts
-			(xy 232.41 182.88) (xy 238.76 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bdd66f0f-ba50-4ea2-8c71-6987f76fa752")
 	)
 	(wire
 		(pts
@@ -3739,16 +3469,6 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 185.42) (xy 260.35 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c581f07a-16c4-44b1-8976-28f208c03005")
-	)
-	(wire
-		(pts
 			(xy 232.41 118.11) (xy 232.41 121.92)
 		)
 		(stroke
@@ -3766,16 +3486,6 @@
 			(type default)
 		)
 		(uuid "c998e5d3-b28a-4a5f-a592-e7b618717ee0")
-	)
-	(wire
-		(pts
-			(xy 222.25 171.45) (xy 222.25 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb759538-5b05-4d14-9083-df67a1934010")
 	)
 	(wire
 		(pts
@@ -3956,16 +3666,6 @@
 			(type default)
 		)
 		(uuid "f1f7cd7c-88ed-4ab8-8a86-7920768c0e2f")
-	)
-	(wire
-		(pts
-			(xy 212.09 182.88) (xy 207.01 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f373d2cd-c468-4982-bdac-70ebddf6193e")
 	)
 	(wire
 		(pts
@@ -4499,29 +4199,6 @@
 			)
 		)
 	)
-	(global_label "IL_R"
-		(shape passive)
-		(at 207.01 182.88 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5f199365-a781-4493-b3f2-c4a5ac507ed5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 201.2656 182.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "HGND1"
 		(shape passive)
 		(at 68.58 104.14 90)
@@ -4535,29 +4212,6 @@
 		(uuid "5fbc7cda-aefd-4c04-8550-ae2fbd81e84f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 68.58 95.8556 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "ADC_ILR"
-		(shape passive)
-		(at 276.86 185.42 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "62d7efa6-3cde-49b1-bb9d-d0a95de71440")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 286.233 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5028,29 +4682,6 @@
 			)
 		)
 	)
-	(global_label "SENS_0V"
-		(shape passive)
-		(at 207.01 187.96 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e615e6a5-628d-4b01-99f7-d2e6efcd3b86")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.9719 187.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "+15V_S"
 		(shape passive)
 		(at 368.3 38.1 180)
@@ -5140,29 +4771,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "VMID"
-		(shape passive)
-		(at 222.25 168.91 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ffb36d64-9825-4bd4-8713-4b0f37b80106")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 222.25 162.6213 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -6352,98 +5960,6 @@
 		)
 	)
 	(symbol
-		(lib_id "pmsDsp:R")
-		(at 222.25 175.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2f6a044a-0155-4a07-aad5-443f7ec6339e")
-		(property "Reference" "R52"
-			(at 224.282 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 224.282 176.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "pmsDsp:R_0603_1608Metric"
-			(at 222.25 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 222.25 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 222.25 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RES 10k 0603 0.1% 25ppm"
-			(at 222.25 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6e296dac-ff21-4c92-a883-3f0973a8c91e")
-		)
-		(pin "2"
-			(uuid "7f1ad619-fdef-4767-9153-08be4841b487")
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
-					(reference "R52")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "pmsDsp:GND")
 		(at 335.28 168.91 0)
 		(unit 1)
@@ -6515,83 +6031,6 @@
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
 					(reference "#PWR04028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "pmsDsp:GND")
-		(at 243.84 193.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "30ecf54d-41fc-4887-b4c5-d81c3a6e2c65")
-		(property "Reference" "#PWR04011"
-			(at 243.84 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 243.84 196.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 243.84 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 243.84 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 243.84 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "07699e0a-e647-4c0d-8723-7362c4934117")
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
-					(reference "#PWR04011")
 					(unit 1)
 				)
 			)
@@ -6759,107 +6198,6 @@
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
 					(reference "C115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "pmsDsp:TLV9061xDBV")
-		(at 246.38 185.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "33707122-642e-4219-bb65-f2eb0981e2f5")
-		(property "Reference" "U24"
-			(at 248.92 180.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TLV9061"
-			(at 248.92 190.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "pmsDsp:SOT-23-5"
-			(at 246.38 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 246.38 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TI TLV9061IDBVR"
-			(at 246.38 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "04d02d02-a6ff-4f8a-98e7-a759e1035e53")
-		)
-		(pin "5"
-			(uuid "aec5dc01-888d-496e-8916-33cdb775785e")
-		)
-		(pin "1"
-			(uuid "284fa09e-250b-47bb-9218-fd0ad557acf2")
-		)
-		(pin "3"
-			(uuid "1bad74bb-d153-40b5-b04c-a388cd6e6b11")
-		)
-		(pin "4"
-			(uuid "940aa47e-644e-440b-bd51-c3f595fc13b3")
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
-					(reference "U24")
 					(unit 1)
 				)
 			)
@@ -7569,98 +6907,6 @@
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
 					(reference "R157")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "pmsDsp:C")
-		(at 232.41 175.26 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "453fd75b-b9dd-4531-953f-38043b0a4b85")
-		(property "Reference" "C119"
-			(at 234.442 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1nF"
-			(at 234.442 176.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "pmsDsp:C_0603_1608Metric"
-			(at 232.41 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 232.41 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 232.41 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CAP 1nF C0G 0603 50V"
-			(at 232.41 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e76483c6-cd3d-48ad-806a-413f317c7370")
-		)
-		(pin "2"
-			(uuid "d953aeb5-37b7-4e1a-a87b-cd28173a2a8e")
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
-					(reference "C119")
 					(unit 1)
 				)
 			)
@@ -8579,96 +7825,6 @@
 		)
 	)
 	(symbol
-		(lib_id "pmsDsp:C")
-		(at 250.19 208.28 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6d495e69-5657-4779-bded-6f8942d1bb8a")
-		(property "Reference" "C120"
-			(at 250.19 204.98 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1nF"
-			(at 250.19 211.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "pmsDsp:C_0603_1608Metric"
-			(at 250.19 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 250.19 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CAP 1nF C0G 0603 50V"
-			(at 250.19 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "926f2df9-2990-456b-9f81-5e6bec83def9")
-		)
-		(pin "2"
-			(uuid "dd415c71-bac1-47cf-8787-1d3d59305c27")
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
-					(reference "C120")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "pmsDsp:+3V3")
 		(at 243.84 55.88 0)
 		(unit 1)
@@ -8839,96 +7995,6 @@
 	)
 	(symbol
 		(lib_id "pmsDsp:R")
-		(at 215.9 182.88 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7247089f-cb87-43de-99ce-1fa8e701c704")
-		(property "Reference" "R51"
-			(at 214.63 177.04 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "49.9k"
-			(at 218.44 179.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "pmsDsp:R_0603_1608Metric"
-			(at 215.9 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 215.9 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RES 49.9k 0603 0.1% 25ppm"
-			(at 215.9 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "960d9100-29e2-4133-a692-f25bdf4de50a")
-		)
-		(pin "2"
-			(uuid "22b5e16e-350b-49ab-8d72-83ae8eb8b88a")
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
-					(reference "R51")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "pmsDsp:R")
 		(at 99.06 60.96 90)
 		(unit 1)
 		(body_style 1)
@@ -9012,83 +8078,6 @@
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
 					(reference "R37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "pmsDsp:+3V3")
-		(at 243.84 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "77b31e1c-d874-436d-a9b1-fc6efa6ca05e")
-		(property "Reference" "#PWR04010"
-			(at 243.84 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 243.84 174 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 243.84 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 243.84 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 243.84 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b9268430-9a55-46c7-94c1-d2ec886ebefc")
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
-					(reference "#PWR04010")
 					(unit 1)
 				)
 			)
@@ -10477,98 +9466,6 @@
 		)
 	)
 	(symbol
-		(lib_id "pmsDsp:C")
-		(at 271.78 193.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "acdee0b5-3340-4f0d-a14d-62d352923a73")
-		(property "Reference" "C36"
-			(at 273.812 191.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2nF"
-			(at 273.812 194.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "pmsDsp:C_0603_1608Metric"
-			(at 271.78 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 271.78 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 271.78 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CAP 2.2nF C0G 0603 50V"
-			(at 271.78 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c4475d26-ba90-4a44-89a7-78e0521bbe25")
-		)
-		(pin "2"
-			(uuid "b295542c-7bf5-43da-ac78-932fd2e5b167")
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
-					(reference "C36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "pmsDsp:GND")
 		(at 360.68 167.64 0)
 		(unit 1)
@@ -10717,96 +9614,6 @@
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
 					(reference "#PWR04015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "pmsDsp:R")
-		(at 264.16 185.42 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "af80fd0a-259e-4966-9c67-6522c32b6d7f")
-		(property "Reference" "R53"
-			(at 264.16 182.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "49.9R"
-			(at 264.16 188.72 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "pmsDsp:R_0603_1608Metric"
-			(at 264.16 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 264.16 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RES 49.9R 0603 1%"
-			(at 264.16 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5c778620-7ea6-49a6-89b5-ecb294e3e3ad")
-		)
-		(pin "2"
-			(uuid "d9275b69-bd93-4a60-b6ba-852354edebfd")
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
-					(reference "R53")
 					(unit 1)
 				)
 			)
@@ -11212,96 +10019,6 @@
 	)
 	(symbol
 		(lib_id "pmsDsp:R")
-		(at 250.19 198.12 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bbee4a74-f343-4d83-a011-235ee711c223")
-		(property "Reference" "R161"
-			(at 250.19 194.82 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 250.19 201.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "pmsDsp:R_0603_1608Metric"
-			(at 250.19 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 250.19 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RES 10k 0603 0.1% 25ppm"
-			(at 250.19 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a19564e2-5b2c-43f3-be0d-a1bf8040e68c")
-		)
-		(pin "2"
-			(uuid "504b6205-8871-430e-a050-0be3e606979f")
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
-					(reference "R161")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "pmsDsp:R")
 		(at 35.56 60.96 90)
 		(unit 1)
 		(body_style 1)
@@ -11463,83 +10180,6 @@
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
 					(reference "#PWR04002")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "pmsDsp:GND")
-		(at 271.78 196.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c6824f54-2b6d-4217-bb8f-dd888c2bca31")
-		(property "Reference" "#PWR04012"
-			(at 271.78 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 271.78 200.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 271.78 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 271.78 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 271.78 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "33ced687-b7a7-41e2-8919-44669f750bf1")
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
-					(reference "#PWR04012")
 					(unit 1)
 				)
 			)
@@ -12971,96 +11611,6 @@
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
 					(reference "C121")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "pmsDsp:R")
-		(at 215.9 187.96 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f7e6a18e-c849-4800-9b46-f872867d2752")
-		(property "Reference" "R160"
-			(at 214.63 191.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "49.9k"
-			(at 218.44 193.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "pmsDsp:R_0603_1608Metric"
-			(at 215.9 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 215.9 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RES 49.9k 0603 0.1% 25ppm"
-			(at 215.9 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "82775361-05e5-400d-b768-24662fefa7d6")
-		)
-		(pin "2"
-			(uuid "9bc237c4-62e0-492d-abf2-4809e477a166")
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/32ed5ad3-878c-4240-bc2a-f3f403ae4a6e"
-					(reference "R160")
 					(unit 1)
 				)
 			)
