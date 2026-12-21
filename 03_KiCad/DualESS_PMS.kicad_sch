@@ -6,12 +6,12 @@
 	(paper "A3")
 	(title_block
 		(title "DualESS PMS Carrier Rev0")
-		(date "2026-12-16")
-		(rev "0a")
+		(date "2026-12-21")
+		(rev "0b")
 		(company "Synergy / EWP DualESS")
 	)
 	(lib_symbols)
-	(text "Metering 3x AMC131M03 | Comms 3x ISOW1044 + W5500 | Interlock: PCS_EN = GPIO AND WDOK -> K7/K8"
+	(text "Metering: 3x AMC3330 (line-to-line V_RS/V_ST/V_TR) + 6x HTR 300-SB -> F28P65x ADC | Comms 3x ISOW1044 + W5500 | Interlock: PCS_EN = GPIO AND WDOK -> K7/K8"
 		(exclude_from_sim no)
 		(at 25.4 30 0)
 		(effects
@@ -97,52 +97,6 @@
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
 					(page "5")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 177.8 86.36)
-		(size 63.5 30.48)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "3eb096fb-97c9-4094-8b4b-cf6accc798be")
-		(property "Sheetname" "COMM 2/2"
-			(at 177.8 85.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5 1.5)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "comm_2.kicad_sch"
-			(at 177.8 117.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
-					(page "9")
 				)
 			)
 		)
@@ -240,52 +194,6 @@
 		)
 	)
 	(sheet
-		(at 330.2 86.36)
-		(size 63.5 30.48)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "9f5770ad-8cfb-42bb-84ab-3b2b140b4530")
-		(property "Sheetname" "IO 2/2"
-			(at 330.2 85.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5 1.5)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "io_2.kicad_sch"
-			(at 330.2 117.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "DualESS_PMS"
-				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
-					(page "11")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 25.4 86.36)
 		(size 63.5 30.48)
 		(exclude_from_sim no)
@@ -347,7 +255,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "b0f62b64-79a9-44ea-ac61-9c490014fd8f")
-		(property "Sheetname" "IO 1/2"
+		(property "Sheetname" "IO"
 			(at 254 85.66 0)
 			(show_name no)
 			(do_not_autoplace no)

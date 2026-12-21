@@ -257,7 +257,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0a"
+      "sch_revision": "0b"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -860,7 +860,7 @@
         "uuid": "08cda78c-8bc6-4ff1-9224-849cea90accf"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR7041,#PWR8001-8030,#PWR10007-10013,#PWR10017-10026,C62-74,C87-88,C90,C93,C96,C99,C103,D5-7,FB9-12,J10,J12,JP2-4,K1-4,R110-113,R121-123,U12-13,U20",
     "variants": []
   },
   "sheets": [
@@ -893,16 +893,8 @@
       "COMM 1/2"
     ],
     [
-      "3eb096fb-97c9-4094-8b4b-cf6accc798be",
-      "COMM 2/2"
-    ],
-    [
       "b0f62b64-79a9-44ea-ac61-9c490014fd8f",
-      "IO 1/2"
-    ],
-    [
-      "9f5770ad-8cfb-42bb-84ab-3b2b140b4530",
-      "IO 2/2"
+      "IO"
     ]
   ],
   "text_variables": {},
