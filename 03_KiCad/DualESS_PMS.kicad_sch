@@ -71,7 +71,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "32ed5ad3-878c-4240-bc2a-f3f403ae4a6e")
-		(property "Sheetname" "VOLTAGE SENSOR"
+		(property "Sheetname" "voltageSensor"
 			(at 100.33 39.8134 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96,7 +96,7 @@
 		(instances
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
-					(page "5")
+					(page "3")
 				)
 			)
 		)
@@ -117,8 +117,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "7102f9fb-8e68-4d31-b7ba-5b28b77195f1")
-		(property "Sheetname" "COMM 1/2"
-			(at 25.4 85.66 0)
+		(property "Sheetname" "comm"
+			(at 25.4 85.5334 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -129,7 +129,7 @@
 			)
 		)
 		(property "Sheetfile" "comm_1.kicad_sch"
-			(at 25.4 117.46 0)
+			(at 25.4 117.4246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -142,7 +142,7 @@
 		(instances
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
-					(page "8")
+					(page "5")
 				)
 			)
 		)
@@ -163,7 +163,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "a5bec149-4f49-47f3-8e6f-ed56c15d495a")
-		(property "Sheetname" "CURRENT_SENSOR"
+		(property "Sheetname" "currentSensor"
 			(at 177.8 38.5434 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -188,7 +188,7 @@
 		(instances
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
-					(page "7")
+					(page "4")
 				)
 			)
 		)
@@ -209,7 +209,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "b0f62b64-79a9-44ea-ac61-9c490014fd8f")
-		(property "Sheetname" "IO"
+		(property "Sheetname" "io"
 			(at 100.33 85.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -234,7 +234,7 @@
 		(instances
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
-					(page "10")
+					(page "6")
 				)
 			)
 		)
@@ -255,8 +255,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "b91ac8b9-77cf-453f-b0dc-3f8d8ddc0c35")
-		(property "Sheetname" "MCU_IF 1/2"
-			(at 25.4 39.94 0)
+		(property "Sheetname" "launchxlF28p55X"
+			(at 25.4 39.8134 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -267,7 +267,7 @@
 			)
 		)
 		(property "Sheetfile" "mcu_if_1.kicad_sch"
-			(at 25.4 71.74 0)
+			(at 25.4 71.7046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -280,7 +280,7 @@
 		(instances
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf"
-					(page "3")
+					(page "2")
 				)
 			)
 		)
