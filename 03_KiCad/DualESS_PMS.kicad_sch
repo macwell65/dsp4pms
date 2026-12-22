@@ -11,7 +11,7 @@
 		(company "Synergy / EWP DualESS")
 	)
 	(lib_symbols)
-	(text "Metering: 3x AMC3330 (line-to-line V_RS/V_ST/V_TR) + 6x HTR 300-SB -> F28P65x ADC | Comms 3x ISOW1044 + W5500 | Interlock: PCS_EN = GPIO AND WDOK -> K7/K8"
+	(text "Metering: 3x AMC3330 (line-to-line V_RS/V_ST/V_TR) + 6x HTR 300-SB -> F28P55x ADC | Comms 2x ISOW1044 + W5500 | Interlock: PCS_EN = GPIO AND WDOK -> K7/K8"
 		(exclude_from_sim no)
 		(at 25.4 30 0)
 		(effects
@@ -22,7 +22,7 @@
 		)
 		(uuid "185e82bf-b2e3-4b54-9ded-24bf2749ee1a")
 	)
-	(text "MCU: TI LAUNCHXL-F28P65X on BoosterPack site1+2 (J101-J104), S4=UP"
+	(text "MCU: TI LAUNCHXL-F28P55X on BoosterPack site1+2 (LP1), S4=UP"
 		(exclude_from_sim no)
 		(at 25.4 25 0)
 		(effects
@@ -82,7 +82,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "meter_1.kicad_sch"
+		(property "Sheetfile" "voltageSensor.kicad_sch"
 			(at 100.33 71.7046 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -128,7 +128,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "comm_1.kicad_sch"
+		(property "Sheetfile" "comm.kicad_sch"
 			(at 25.4 117.4246 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -174,7 +174,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "meter_3.kicad_sch"
+		(property "Sheetfile" "currentSensor.kicad_sch"
 			(at 177.8 70.4346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -220,7 +220,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "io_1.kicad_sch"
+		(property "Sheetfile" "io.kicad_sch"
 			(at 100.33 117.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -266,7 +266,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "mcu_if_1.kicad_sch"
+		(property "Sheetfile" "launchxlF28p55x.kicad_sch"
 			(at 25.4 71.7046 0)
 			(show_name no)
 			(do_not_autoplace no)

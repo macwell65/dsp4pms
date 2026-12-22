@@ -1194,683 +1194,122 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "pmsDsp:Conn_02x10_Odd_Even"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
+		(symbol "pmsDsp:LAUNCHXL_F28P55X"
+			(pin_names (offset 0.254))
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 1.27 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
+			(property "Reference" "LP" (at 1.27 15.24 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+			(property "Value" "LAUNCHXL-F28P55X" (at 1.27 -16.51 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+			(property "Footprint" "pmsDsp:LAUNCHXL-F28P55X" (at 1.27 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Datasheet" "https://www.ti.com/lit/ug/sprujc0a/sprujc0a.pdf" (at 1.27 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "Description" "TI LAUNCHXL-F28P55X LaunchPad, 80-pin BoosterPack J1-J8 as one part. Pin number = BoosterPack pin number (1-80)" (at 1.27 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+			(property "ki_keywords" "LaunchPad C2000 F28P55x BoosterPack" (at 1.27 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27))))
+			(symbol "LAUNCHXL_F28P55X_1_1"
+				(rectangle (start -3.81 13.97) (end 6.35 -13.97) (stroke (width 0.254) (type default)) (fill (type background)))
+				(text "J1" (at -2.54 12.7 0) (effects (font (size 1.016 1.016))))
+				(text "J3" (at 5.08 12.7 0) (effects (font (size 1.016 1.016))))
+				(text "SITE 1" (at 1.27 12.7 0) (effects (font (size 0.6 0.6))))
+				(pin passive line (at -5.08 10.16 0) (length 1.27) (name "3V3" (effects (font (size 0.7 0.7)))) (number "1" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 7.62 0) (length 1.27) (name "B11" (effects (font (size 0.7 0.7)))) (number "2" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 5.08 0) (length 1.27) (name "GPIO28" (effects (font (size 0.7 0.7)))) (number "3" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 2.54 0) (length 1.27) (name "GPIO29" (effects (font (size 0.7 0.7)))) (number "4" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 0 0) (length 1.27) (name "NC" (effects (font (size 0.7 0.7)))) (number "5" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -2.54 0) (length 1.27) (name "A7/C3" (effects (font (size 0.7 0.7)))) (number "6" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -5.08 0) (length 1.27) (name "GPIO9" (effects (font (size 0.7 0.7)))) (number "7" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -7.62 0) (length 1.27) (name "GPIO24" (effects (font (size 0.7 0.7)))) (number "8" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -10.16 0) (length 1.27) (name "GPIO51" (effects (font (size 0.7 0.7)))) (number "9" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -12.7 0) (length 1.27) (name "GPIO34" (effects (font (size 0.7 0.7)))) (number "10" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 10.16 180) (length 1.27) (name "5V" (effects (font (size 0.7 0.7)))) (number "21" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 7.62 180) (length 1.27) (name "GND" (effects (font (size 0.7 0.7)))) (number "22" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 5.08 180) (length 1.27) (name "A6" (effects (font (size 0.7 0.7)))) (number "23" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 2.54 180) (length 1.27) (name "B2/C6" (effects (font (size 0.7 0.7)))) (number "24" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 0 180) (length 1.27) (name "A11/C0" (effects (font (size 0.7 0.7)))) (number "25" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -2.54 180) (length 1.27) (name "A14/C4" (effects (font (size 0.7 0.7)))) (number "26" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -5.08 180) (length 1.27) (name "A2/B6" (effects (font (size 0.7 0.7)))) (number "27" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -7.62 180) (length 1.27) (name "B3" (effects (font (size 0.7 0.7)))) (number "28" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -10.16 180) (length 1.27) (name "C1" (effects (font (size 0.7 0.7)))) (number "29" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -12.7 180) (length 1.27) (name "A1/DACB" (effects (font (size 0.7 0.7)))) (number "30" (effects (font (size 0.7 0.7)))))
 			)
-			(property "Value" "Conn_02x10_Odd_Even"
-				(at 1.27 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
+			(symbol "LAUNCHXL_F28P55X_2_1"
+				(rectangle (start -3.81 13.97) (end 6.35 -13.97) (stroke (width 0.254) (type default)) (fill (type background)))
+				(text "J4" (at -2.54 12.7 0) (effects (font (size 1.016 1.016))))
+				(text "J2" (at 5.08 12.7 0) (effects (font (size 1.016 1.016))))
+				(text "SITE 1" (at 1.27 12.7 0) (effects (font (size 0.6 0.6))))
+				(pin passive line (at -5.08 10.16 0) (length 1.27) (name "GPIO0" (effects (font (size 0.7 0.7)))) (number "40" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 7.62 0) (length 1.27) (name "GPIO1" (effects (font (size 0.7 0.7)))) (number "39" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 5.08 0) (length 1.27) (name "GPIO2" (effects (font (size 0.7 0.7)))) (number "38" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 2.54 0) (length 1.27) (name "GPIO3" (effects (font (size 0.7 0.7)))) (number "37" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 0 0) (length 1.27) (name "GPIO10" (effects (font (size 0.7 0.7)))) (number "36" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -2.54 0) (length 1.27) (name "GPIO11" (effects (font (size 0.7 0.7)))) (number "35" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -5.08 0) (length 1.27) (name "GPIO22" (effects (font (size 0.7 0.7)))) (number "34" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -7.62 0) (length 1.27) (name "GPIO23" (effects (font (size 0.7 0.7)))) (number "33" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -10.16 0) (length 1.27) (name "GPIO4" (effects (font (size 0.7 0.7)))) (number "32" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -12.7 0) (length 1.27) (name "GPIO5" (effects (font (size 0.7 0.7)))) (number "31" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 10.16 180) (length 1.27) (name "GND" (effects (font (size 0.7 0.7)))) (number "20" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 7.62 180) (length 1.27) (name "GPIO57" (effects (font (size 0.7 0.7)))) (number "19" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 5.08 180) (length 1.27) (name "GPIO32" (effects (font (size 0.7 0.7)))) (number "18" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 2.54 180) (length 1.27) (name "GPIO31" (effects (font (size 0.7 0.7)))) (number "17" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 0 180) (length 1.27) (name "XRSn" (effects (font (size 0.7 0.7)))) (number "16" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -2.54 180) (length 1.27) (name "GPIO8" (effects (font (size 0.7 0.7)))) (number "15" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -5.08 180) (length 1.27) (name "GPIO17" (effects (font (size 0.7 0.7)))) (number "14" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -7.62 180) (length 1.27) (name "GPIO21" (effects (font (size 0.7 0.7)))) (number "13" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -10.16 180) (length 1.27) (name "GPIO47" (effects (font (size 0.7 0.7)))) (number "12" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -12.7 180) (length 1.27) (name "GPIO48" (effects (font (size 0.7 0.7)))) (number "11" (effects (font (size 0.7 0.7)))))
 			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
+			(symbol "LAUNCHXL_F28P55X_3_1"
+				(rectangle (start -3.81 13.97) (end 6.35 -13.97) (stroke (width 0.254) (type default)) (fill (type background)))
+				(text "J5" (at -2.54 12.7 0) (effects (font (size 1.016 1.016))))
+				(text "J7" (at 5.08 12.7 0) (effects (font (size 1.016 1.016))))
+				(text "SITE 2" (at 1.27 12.7 0) (effects (font (size 0.6 0.6))))
+				(pin passive line (at -5.08 10.16 0) (length 1.27) (name "3V3" (effects (font (size 0.7 0.7)))) (number "41" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 7.62 0) (length 1.27) (name "C14" (effects (font (size 0.7 0.7)))) (number "42" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 5.08 0) (length 1.27) (name "GPIO15" (effects (font (size 0.7 0.7)))) (number "43" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 2.54 0) (length 1.27) (name "GPIO56" (effects (font (size 0.7 0.7)))) (number "44" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 0 0) (length 1.27) (name "NC" (effects (font (size 0.7 0.7)))) (number "45" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -2.54 0) (length 1.27) (name "A9" (effects (font (size 0.7 0.7)))) (number "46" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -5.08 0) (length 1.27) (name "GPIO14" (effects (font (size 0.7 0.7)))) (number "47" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -7.62 0) (length 1.27) (name "GPIO55" (effects (font (size 0.7 0.7)))) (number "48" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -10.16 0) (length 1.27) (name "GPIO18" (effects (font (size 0.7 0.7)))) (number "49" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -12.7 0) (length 1.27) (name "GPIO19" (effects (font (size 0.7 0.7)))) (number "50" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 10.16 180) (length 1.27) (name "5V" (effects (font (size 0.7 0.7)))) (number "61" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 7.62 180) (length 1.27) (name "GND" (effects (font (size 0.7 0.7)))) (number "62" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 5.08 180) (length 1.27) (name "B0/C11" (effects (font (size 0.7 0.7)))) (number "63" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 2.54 180) (length 1.27) (name "A10/C10" (effects (font (size 0.7 0.7)))) (number "64" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 0 180) (length 1.27) (name "A5" (effects (font (size 0.7 0.7)))) (number "65" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -2.54 180) (length 1.27) (name "A4/B8" (effects (font (size 0.7 0.7)))) (number "66" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -5.08 180) (length 1.27) (name "B4/C8" (effects (font (size 0.7 0.7)))) (number "67" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -7.62 180) (length 1.27) (name "B5" (effects (font (size 0.7 0.7)))) (number "68" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -10.16 180) (length 1.27) (name "A12/C5" (effects (font (size 0.7 0.7)))) (number "69" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -12.7 180) (length 1.27) (name "A0/DACA" (effects (font (size 0.7 0.7)))) (number "70" (effects (font (size 0.7 0.7)))))
 			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, double row, 02x10, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_2x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_02x10_Odd_Even_1_1"
-				(rectangle
-					(start -1.27 11.43)
-					(end 3.81 -13.97)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 10.287)
-					(end 0 10.033)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 7.747)
-					(end 0 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -10.033)
-					(end 0 -10.287)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -12.573)
-					(end 0 -12.827)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 10.287)
-					(end 2.54 10.033)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 7.747)
-					(end 2.54 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 5.207)
-					(end 2.54 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 2.667)
-					(end 2.54 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 0.127)
-					(end 2.54 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -2.413)
-					(end 2.54 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -4.953)
-					(end 2.54 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -7.493)
-					(end 2.54 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -10.033)
-					(end 2.54 -10.287)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -12.573)
-					(end 2.54 -12.827)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 10.16 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 10.16 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 7.62 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 7.62 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 5.08 180)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 3.81)
-					(name "Pin_8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name "Pin_10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 3.81)
-					(name "Pin_12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 180)
-					(length 3.81)
-					(name "Pin_14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -7.62 0)
-					(length 3.81)
-					(name "Pin_15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -7.62 180)
-					(length 3.81)
-					(name "Pin_16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -10.16 0)
-					(length 3.81)
-					(name "Pin_17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -10.16 180)
-					(length 3.81)
-					(name "Pin_18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -12.7 0)
-					(length 3.81)
-					(name "Pin_19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -12.7 180)
-					(length 3.81)
-					(name "Pin_20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
+			(symbol "LAUNCHXL_F28P55X_4_1"
+				(rectangle (start -3.81 13.97) (end 6.35 -13.97) (stroke (width 0.254) (type default)) (fill (type background)))
+				(text "J8" (at -2.54 12.7 0) (effects (font (size 1.016 1.016))))
+				(text "J6" (at 5.08 12.7 0) (effects (font (size 1.016 1.016))))
+				(text "SITE 2" (at 1.27 12.7 0) (effects (font (size 0.6 0.6))))
+				(pin passive line (at -5.08 10.16 0) (length 1.27) (name "GPIO12" (effects (font (size 0.7 0.7)))) (number "80" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 7.62 0) (length 1.27) (name "GPIO13" (effects (font (size 0.7 0.7)))) (number "79" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 5.08 0) (length 1.27) (name "GPIO6" (effects (font (size 0.7 0.7)))) (number "78" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 2.54 0) (length 1.27) (name "GPIO7" (effects (font (size 0.7 0.7)))) (number "77" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 0 0) (length 1.27) (name "GPIO37" (effects (font (size 0.7 0.7)))) (number "76" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -2.54 0) (length 1.27) (name "GPIO35" (effects (font (size 0.7 0.7)))) (number "75" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -5.08 0) (length 1.27) (name "GPIO62" (effects (font (size 0.7 0.7)))) (number "74" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -7.62 0) (length 1.27) (name "GPIO63" (effects (font (size 0.7 0.7)))) (number "73" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -10.16 0) (length 1.27) (name "GPIO58" (effects (font (size 0.7 0.7)))) (number "72" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at -5.08 -12.7 0) (length 1.27) (name "GPIO33" (effects (font (size 0.7 0.7)))) (number "71" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 10.16 180) (length 1.27) (name "GND" (effects (font (size 0.7 0.7)))) (number "60" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 7.62 180) (length 1.27) (name "GPIO27" (effects (font (size 0.7 0.7)))) (number "59" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 5.08 180) (length 1.27) (name "GPIO25" (effects (font (size 0.7 0.7)))) (number "58" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 2.54 180) (length 1.27) (name "GPIO30" (effects (font (size 0.7 0.7)))) (number "57" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 0 180) (length 1.27) (name "XRSn" (effects (font (size 0.7 0.7)))) (number "56" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -2.54 180) (length 1.27) (name "GPIO60" (effects (font (size 0.7 0.7)))) (number "55" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -5.08 180) (length 1.27) (name "GPIO61" (effects (font (size 0.7 0.7)))) (number "54" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -7.62 180) (length 1.27) (name "GPIO20" (effects (font (size 0.7 0.7)))) (number "53" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -10.16 180) (length 1.27) (name "GPIO26" (effects (font (size 0.7 0.7)))) (number "52" (effects (font (size 0.7 0.7)))))
+				(pin passive line (at 7.62 -12.7 180) (length 1.27) (name "GPIO16" (effects (font (size 0.7 0.7)))) (number "51" (effects (font (size 0.7 0.7)))))
 			)
 			(embedded_fonts no)
 		)
@@ -2898,7 +2337,7 @@
 		)
 		(uuid "568c141f-8997-415d-a516-960528b1724c")
 	)
-	(text "J103"
+	(text "J5/J7"
 		(exclude_from_sim no)
 		(at 26.59 119.04 0)
 		(effects
@@ -2922,7 +2361,7 @@
 		)
 		(uuid "72db01ab-b2d9-4085-a391-b0e67820d8d9")
 	)
-	(text "J102"
+	(text "J4/J2"
 		(exclude_from_sim no)
 		(at 263.72 22.52 0)
 		(effects
@@ -3053,6 +2492,14 @@
 		(uuid "01552638-8ddf-44a1-9751-b7ba2ca8c124")
 	)
 	(no_connect
+		(at 193.04 53.34)
+		(uuid "1317a538-29b6-4451-a8b1-eecb9c2fded9")
+	)
+	(no_connect
+		(at 193.04 55.88)
+		(uuid "9122d1b2-5be7-4fd7-b087-5790e56e230c")
+	)
+	(no_connect
 		(at 60.96 149.86)
 		(uuid "0be8ce72-192d-480f-a702-9e9ddced1f4b")
 	)
@@ -3129,7 +2576,7 @@
 		(uuid "7e014a96-2709-4f44-b35a-95378f5c7b99")
 	)
 	(no_connect
-		(at 330.2 40.64)
+		(at 330.2 38.1)
 		(uuid "899eaf7c-d0c4-40dc-b159-c544d4e0350a")
 	)
 	(no_connect
@@ -3984,16 +3431,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 53.34) (xy 193.04 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "751ff9a5-df0f-43d0-bd76-a56582377d41")
-	)
-	(wire
-		(pts
 			(xy 287.02 48.26) (xy 299.72 48.26)
 		)
 		(stroke
@@ -4054,7 +3491,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 38.1) (xy 342.9 38.1)
+			(xy 330.2 40.64) (xy 342.9 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4164,7 +3601,7 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 38.1) (xy 342.9 43.18)
+			(xy 342.9 40.64) (xy 342.9 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4261,16 +3698,6 @@
 			(type default)
 		)
 		(uuid "ab5f75c4-5bda-432d-9d3e-eb3404bd93bf")
-	)
-	(wire
-		(pts
-			(xy 162.56 55.88) (xy 193.04 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abaee1e1-fe45-4849-8a88-1794ee9ec6b1")
 	)
 	(wire
 		(pts
@@ -4932,7 +4359,7 @@
 		)
 		(uuid "7ed11642-f4cd-4569-929a-08ffe540cd4e")
 	)
-	(label "DACA"
+	(label "DACB"
 		(at 93.98 101.6 0)
 		(effects
 			(font
@@ -5038,28 +4465,15 @@
 			)
 		)
 	)
-	(global_label "DACB"
-		(shape passive)
+	(label "DACA"
 		(at 83.82 149.86 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "24121253-a3ae-4698-80f3-0a093a187255")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 90.5925 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "3136500c-d08c-4f80-a90e-35121f3a9b22")
 	)
 	(global_label "CAN2_RXD"
 		(shape passive)
@@ -5153,28 +4567,15 @@
 			)
 		)
 	)
-	(global_label "DACB"
-		(shape passive)
+	(label "DACB"
 		(at 248.92 175.26 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify right bottom)
 		)
-		(uuid "4276bb29-4650-499d-adbc-a6afc4da95f1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 242.1475 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "3394e8f1-03c5-47a5-8f79-cbd7b4eb5135")
 	)
 	(global_label "TRIG_OUT"
 		(shape passive)
@@ -5544,29 +4945,6 @@
 			)
 		)
 	)
-	(global_label "CAN3_RXD"
-		(shape passive)
-		(at 162.56 55.88 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b8a652b8-552c-475f-a77e-7fb893bae00d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.0704 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "ETH_CS"
 		(shape passive)
 		(at 226.06 38.1 0)
@@ -5702,29 +5080,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "CAN3_TXD"
-		(shape passive)
-		(at 162.56 53.34 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d259342c-676d-433a-9147-f69552da7bcb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 151.3728 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -7205,9 +6560,9 @@
 		)
 	)
 	(symbol
-		(lib_id "pmsDsp:Conn_02x10_Odd_Even")
+		(lib_id "pmsDsp:LAUNCHXL_F28P55X")
 		(at 66.04 137.16 0)
-		(unit 1)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7215,8 +6570,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56d722ea-824c-4834-aeda-c7449a81f57f")
-		(property "Reference" "J103"
-			(at 66.04 121.59 0)
+		(property "Reference" "LP1"
+			(at 67.31 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7225,8 +6580,8 @@
 				)
 			)
 		)
-		(property "Value" "LP_BP"
-			(at 66.04 152.73 0)
+		(property "Value" "LAUNCHXL-F28P55X"
+			(at 67.31 152.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7235,7 +6590,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pmsDsp:PinHeader_2x10_P2.54mm_Vertical"
+		(property "Footprint" "pmsDsp:LAUNCHXL-F28P55X"
 			(at 66.04 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7267,7 +6622,7 @@
 				)
 			)
 		)
-		(property "MPN" "Samtec TSW-110-xx-G-D (하면 실장, 스택높이 확인)"
+		(property "MPN" "LAUNCHXL-F28P55X + 2x10 2.54mm connector x4"
 			(at 66.04 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7278,8 +6633,9 @@
 				)
 			)
 		)
-		(property "Note" "LaunchPad BoosterPack J1/J3 site2"
+		(property "Note" "One part: 4x 2x10 BoosterPack connectors + board outline 139.7x58.42mm"
 			(at 68.326 118.618 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7288,71 +6644,71 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "41"
 			(uuid "1e07f902-cef8-4c16-bf62-193a351a126a")
 		)
-		(pin "10"
+		(pin "65"
 			(uuid "5740620a-57e8-4652-9b75-acb7db208991")
 		)
-		(pin "11"
+		(pin "46"
 			(uuid "802e33d4-633e-4891-96a0-cf79f648d262")
 		)
-		(pin "12"
+		(pin "66"
 			(uuid "8d733e02-41e6-45b5-9163-9941b3c0795c")
 		)
-		(pin "13"
+		(pin "47"
 			(uuid "b79518aa-a845-4e9e-9424-f0108fcdbdb8")
 		)
-		(pin "14"
+		(pin "67"
 			(uuid "83e402b7-726c-485a-a7c2-55eab068aecd")
 		)
-		(pin "15"
+		(pin "48"
 			(uuid "97214f60-8508-4d59-a4a6-8873a2e27026")
 		)
-		(pin "16"
+		(pin "68"
 			(uuid "c552853b-d0cc-402c-b7aa-c75aaf5e8c41")
 		)
-		(pin "17"
+		(pin "49"
 			(uuid "aa034000-0ada-4c26-9756-f199bde5c234")
 		)
-		(pin "18"
+		(pin "69"
 			(uuid "4244cbd5-f307-4ea7-b183-46cc87e132d6")
 		)
-		(pin "19"
+		(pin "50"
 			(uuid "6db78428-2bb8-4a63-9d2f-10ae0a1230a4")
 		)
-		(pin "2"
+		(pin "61"
 			(uuid "dfe05d0d-e11c-4abe-b573-b7d4647f6ada")
 		)
-		(pin "20"
+		(pin "70"
 			(uuid "ccc2912e-2088-4530-999b-b71835691b66")
 		)
-		(pin "3"
+		(pin "42"
 			(uuid "9a1def10-4e31-48d9-8852-2472879eaff8")
 		)
-		(pin "4"
+		(pin "62"
 			(uuid "848ee2bf-8606-43a3-9688-908466e4099e")
 		)
-		(pin "5"
+		(pin "43"
 			(uuid "4136bb58-f0de-4ab1-bc0b-58eaf915d0e3")
 		)
-		(pin "6"
+		(pin "63"
 			(uuid "b3298d6d-0fac-485d-9dd1-1c15b0cd1e0c")
 		)
-		(pin "7"
+		(pin "44"
 			(uuid "8b557bb2-e39c-4b07-b5c8-768e2a018fc3")
 		)
-		(pin "8"
+		(pin "64"
 			(uuid "31284164-134d-45b1-9a5a-21b48cb9ca19")
 		)
-		(pin "9"
+		(pin "45"
 			(uuid "f92869c2-12cf-432b-b185-22374b2b3ad0")
 		)
 		(instances
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/b91ac8b9-77cf-453f-b0dc-3f8d8ddc0c35"
-					(reference "J103")
-					(unit 1)
+					(reference "LP1")
+					(unit 3)
 				)
 			)
 		)
@@ -7599,9 +6955,9 @@
 		)
 	)
 	(symbol
-		(lib_id "pmsDsp:Conn_02x10_Odd_Even")
+		(lib_id "pmsDsp:LAUNCHXL_F28P55X")
 		(at 322.58 43.18 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7609,8 +6965,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "65804e09-e96e-481b-93c8-66549066ab36")
-		(property "Reference" "J102"
-			(at 322.58 27.61 0)
+		(property "Reference" "LP1"
+			(at 323.85 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7619,8 +6975,8 @@
 				)
 			)
 		)
-		(property "Value" "LP_BP"
-			(at 322.58 58.75 0)
+		(property "Value" "LAUNCHXL-F28P55X"
+			(at 323.85 58.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7629,7 +6985,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pmsDsp:PinHeader_2x10_P2.54mm_Vertical"
+		(property "Footprint" "pmsDsp:LAUNCHXL-F28P55X"
 			(at 322.58 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7661,7 +7017,7 @@
 				)
 			)
 		)
-		(property "MPN" "Samtec TSW-110-xx-G-D (하면 실장, 스택높이 확인)"
+		(property "MPN" "LAUNCHXL-F28P55X + 2x10 2.54mm connector x4"
 			(at 322.58 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7672,8 +7028,9 @@
 				)
 			)
 		)
-		(property "Note" "LaunchPad BoosterPack J4/J2 site1"
+		(property "Note" "One part: 4x 2x10 BoosterPack connectors + board outline 139.7x58.42mm"
 			(at 324.358 24.384 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7682,77 +7039,77 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "40"
 			(uuid "7d4ebe40-d2e7-4947-83bb-a7bb5d4c627a")
 		)
-		(pin "10"
+		(pin "16"
 			(uuid "8b71b837-a11d-4841-a87c-59dc295cc091")
 		)
-		(pin "11"
+		(pin "35"
 			(uuid "ee898662-de2c-476c-8dab-641f9477a4c2")
 		)
-		(pin "12"
+		(pin "15"
 			(uuid "f35ca0c3-9cc9-4ece-87e2-9cee14ddfa09")
 		)
-		(pin "13"
+		(pin "34"
 			(uuid "17b10472-5ea2-412a-8492-4347050c2c6d")
 		)
 		(pin "14"
 			(uuid "db00ad08-1b71-4a33-873a-13d7fc8bebc7")
 		)
-		(pin "15"
+		(pin "33"
 			(uuid "bd143e85-4bb6-4875-a4f3-186823a3bf96")
 		)
-		(pin "16"
+		(pin "13"
 			(uuid "1c0491e6-9572-470e-82e6-d63c6a882fd6")
 		)
-		(pin "17"
+		(pin "32"
 			(uuid "9d5f9d0a-f1e0-48d9-8bf4-8b49de41f5c4")
 		)
-		(pin "18"
+		(pin "12"
 			(uuid "a5c6b566-25fb-4805-aee5-c5096a36d39d")
 		)
-		(pin "19"
+		(pin "31"
 			(uuid "2181302a-3308-4126-b81a-def7acd64f81")
 		)
-		(pin "2"
+		(pin "20"
 			(uuid "34a67149-b1fb-41b5-af4d-41ec44a90b54")
 		)
-		(pin "20"
+		(pin "11"
 			(uuid "7cf807d1-72b9-4580-a166-dc55dd3db118")
 		)
-		(pin "3"
+		(pin "39"
 			(uuid "123d07ae-fcfa-4fc3-ad6b-1970fbe12328")
 		)
-		(pin "4"
+		(pin "19"
 			(uuid "dba9f074-cf66-4f4b-a44b-7380346804b6")
 		)
-		(pin "5"
+		(pin "38"
 			(uuid "b12668dd-2997-48a7-b066-bed0a64aece7")
 		)
-		(pin "6"
+		(pin "18"
 			(uuid "4554fe6b-5742-492b-95cc-11d2c18a5ad1")
 		)
-		(pin "7"
+		(pin "37"
 			(uuid "b04e636f-34d0-48c1-bc5e-df34af4bc683")
 		)
-		(pin "8"
+		(pin "17"
 			(uuid "20c7fe09-b4b1-4e6a-b6d1-80c5091dabb0")
 		)
-		(pin "9"
+		(pin "36"
 			(uuid "ecc244c0-5701-4bb7-bfec-e3cf674eb872")
 		)
 		(instances
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/b91ac8b9-77cf-453f-b0dc-3f8d8ddc0c35"
-					(reference "J102")
-					(unit 1)
+					(reference "LP1")
+					(unit 2)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "pmsDsp:Conn_02x10_Odd_Even")
+		(lib_id "pmsDsp:LAUNCHXL_F28P55X")
 		(at 66.04 40.64 0)
 		(unit 1)
 		(body_style 1)
@@ -7762,8 +7119,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "676bd57a-3268-43e2-9fb7-2a32e6c87d75")
-		(property "Reference" "J101"
-			(at 66.04 26.67 0)
+		(property "Reference" "LP1"
+			(at 67.31 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7772,8 +7129,8 @@
 				)
 			)
 		)
-		(property "Value" "LP_BP"
-			(at 66.04 56.21 0)
+		(property "Value" "LAUNCHXL-F28P55X"
+			(at 67.31 56.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7782,7 +7139,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pmsDsp:PinHeader_2x10_P2.54mm_Vertical"
+		(property "Footprint" "pmsDsp:LAUNCHXL-F28P55X"
 			(at 66.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7814,7 +7171,7 @@
 				)
 			)
 		)
-		(property "MPN" "Samtec TSW-110-xx-G-D (하면 실장, 스택높이 확인)"
+		(property "MPN" "LAUNCHXL-F28P55X + 2x10 2.54mm connector x4"
 			(at 66.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7825,8 +7182,9 @@
 				)
 			)
 		)
-		(property "Note" "LaunchPad BoosterPack J1/J3 site1"
+		(property "Note" "One part: 4x 2x10 BoosterPack connectors + board outline 139.7x58.42mm"
 			(at 67.056 22.098 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7838,67 +7196,67 @@
 		(pin "1"
 			(uuid "7f51e629-8517-4318-8e6d-0712c641efad")
 		)
-		(pin "10"
+		(pin "25"
 			(uuid "a1e910a4-b6bf-41c9-b3d1-f39f23316506")
 		)
-		(pin "11"
+		(pin "6"
 			(uuid "4156899a-df79-47fe-8194-5c8bf2a1dc86")
 		)
-		(pin "12"
+		(pin "26"
 			(uuid "ceaa2a0f-b1dd-4d8a-b2e1-5e9d9807586c")
 		)
-		(pin "13"
+		(pin "7"
 			(uuid "8a7a4fd7-7dd9-4b1e-83b9-fa8994af9cae")
 		)
-		(pin "14"
+		(pin "27"
 			(uuid "4d5531dc-402a-4f2b-b667-bbb7731f900d")
 		)
-		(pin "15"
+		(pin "8"
 			(uuid "401085f0-d711-4aa0-aae2-766a5719ab98")
 		)
-		(pin "16"
+		(pin "28"
 			(uuid "fa559436-1436-414a-8fb8-d1b76fe39ca9")
 		)
-		(pin "17"
+		(pin "9"
 			(uuid "50cfa98a-5a94-4dd3-ae13-54ed0db18bd9")
 		)
-		(pin "18"
+		(pin "29"
 			(uuid "b03e0d87-fd19-4d68-aa96-cd197ab1b9b4")
 		)
-		(pin "19"
+		(pin "10"
 			(uuid "d330327e-9425-4950-9ddd-1842d51213b5")
 		)
-		(pin "2"
+		(pin "21"
 			(uuid "7b5de7a4-7414-48be-853a-3e58a26d24be")
 		)
-		(pin "20"
+		(pin "30"
 			(uuid "109eceed-8731-4f46-aa1e-957823a13f69")
 		)
-		(pin "3"
+		(pin "2"
 			(uuid "d5b7f831-b8fe-44ac-9e38-4b13c890d908")
 		)
-		(pin "4"
+		(pin "22"
 			(uuid "7ca78a4b-68ca-413e-afc3-5bec2a036b5e")
 		)
-		(pin "5"
+		(pin "3"
 			(uuid "657f7883-34d2-4ad7-831e-6e48eb60b7e2")
 		)
-		(pin "6"
+		(pin "23"
 			(uuid "b01e5037-2a50-4af6-a274-37fe4527f084")
 		)
-		(pin "7"
+		(pin "4"
 			(uuid "0b5d7b66-0a7e-45c0-af51-fba015d27fd8")
 		)
-		(pin "8"
+		(pin "24"
 			(uuid "d0a0cb2a-9d90-4533-b1a9-62f8384899d9")
 		)
-		(pin "9"
+		(pin "5"
 			(uuid "856c1344-f5df-4600-a65d-5834ac71f4fe")
 		)
 		(instances
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/b91ac8b9-77cf-453f-b0dc-3f8d8ddc0c35"
-					(reference "J101")
+					(reference "LP1")
 					(unit 1)
 				)
 			)
@@ -10001,9 +9359,9 @@
 		)
 	)
 	(symbol
-		(lib_id "pmsDsp:Conn_02x10_Odd_Even")
+		(lib_id "pmsDsp:LAUNCHXL_F28P55X")
 		(at 198.12 43.18 0)
-		(unit 1)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10011,8 +9369,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6198f9e-2dac-4dd5-95ee-25be2d367feb")
-		(property "Reference" "J104"
-			(at 198.12 27.61 0)
+		(property "Reference" "LP1"
+			(at 199.39 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10021,8 +9379,8 @@
 				)
 			)
 		)
-		(property "Value" "LP_BP"
-			(at 198.12 58.75 0)
+		(property "Value" "LAUNCHXL-F28P55X"
+			(at 199.39 58.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10031,7 +9389,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pmsDsp:PinHeader_2x10_P2.54mm_Vertical"
+		(property "Footprint" "pmsDsp:LAUNCHXL-F28P55X"
 			(at 198.12 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10063,7 +9421,7 @@
 				)
 			)
 		)
-		(property "MPN" "Samtec TSW-110-xx-G-D (하면 실장, 스택높이 확인)"
+		(property "MPN" "LAUNCHXL-F28P55X + 2x10 2.54mm connector x4"
 			(at 198.12 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10074,8 +9432,9 @@
 				)
 			)
 		)
-		(property "Note" "LaunchPad BoosterPack J4/J2 site2"
+		(property "Note" "One part: 4x 2x10 BoosterPack connectors + board outline 139.7x58.42mm"
 			(at 202.184 24.638 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10084,71 +9443,71 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "80"
 			(uuid "391d8019-abaf-4de7-b4fc-9fc6557adf28")
 		)
-		(pin "10"
+		(pin "56"
 			(uuid "d80cd3bf-8125-48bd-aa1d-f21af895c33d")
 		)
-		(pin "11"
+		(pin "75"
 			(uuid "c34ec4d4-8319-461a-96dd-561b9ab058b6")
 		)
-		(pin "12"
+		(pin "55"
 			(uuid "399b99d2-9099-43d6-a3de-c846ae4e5d3b")
 		)
-		(pin "13"
+		(pin "74"
 			(uuid "4840a552-b378-41a2-8cf1-272738e43cc7")
 		)
-		(pin "14"
+		(pin "54"
 			(uuid "1c09dc73-2f4f-4617-8ff9-c5572378d2dc")
 		)
-		(pin "15"
+		(pin "73"
 			(uuid "df2bb238-d33d-4e0d-b783-8e691e24f08f")
 		)
-		(pin "16"
+		(pin "53"
 			(uuid "20320e9b-42d0-4dad-920d-96dccac9bcb1")
 		)
-		(pin "17"
+		(pin "72"
 			(uuid "f9495d25-5271-4714-99ee-34e23ba12ef7")
 		)
-		(pin "18"
+		(pin "52"
 			(uuid "40ca759a-cae1-4363-a922-a25b232fac64")
 		)
-		(pin "19"
+		(pin "71"
 			(uuid "734c87ae-cb1a-475e-b0bd-c8233a356e6a")
 		)
-		(pin "2"
+		(pin "60"
 			(uuid "82690a07-36c3-4048-bf89-1fa5a3f06cf8")
 		)
-		(pin "20"
+		(pin "51"
 			(uuid "dbf42a61-d283-45ea-acb0-13156663a02c")
 		)
-		(pin "3"
+		(pin "79"
 			(uuid "06dc805e-2a9d-4f67-9519-a35b46da0d53")
 		)
-		(pin "4"
+		(pin "59"
 			(uuid "d356e30a-35ac-410b-9f88-10e955b5efd0")
 		)
-		(pin "5"
+		(pin "78"
 			(uuid "8f27ffd0-427f-4ae4-b6c9-6f711950eba0")
 		)
-		(pin "6"
+		(pin "58"
 			(uuid "54f34576-bf37-4618-9afb-3b62793cae14")
 		)
-		(pin "7"
+		(pin "77"
 			(uuid "8d4cc307-f1dc-486c-983e-b11a91b737a8")
 		)
-		(pin "8"
+		(pin "57"
 			(uuid "b305775d-4087-40de-9f01-58d062bb9393")
 		)
-		(pin "9"
+		(pin "76"
 			(uuid "9129bf15-3dcb-40da-8c0d-7a922a8192a7")
 		)
 		(instances
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/b91ac8b9-77cf-453f-b0dc-3f8d8ddc0c35"
-					(reference "J104")
-					(unit 1)
+					(reference "LP1")
+					(unit 4)
 				)
 			)
 		)
