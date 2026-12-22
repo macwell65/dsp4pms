@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "pmsDsp") (type "KiCad") (uri "${KIPRJMOD}/pmsDsp.pretty") (options "") (descr ""))
+)
