@@ -11,7 +11,7 @@
 		(company "Synergy / EWP DualESS")
 	)
 	(lib_symbols)
-	(text "Metering: 3x AMC3330 (line-to-line V_RS/V_ST/V_TR) + 6x HTR 300-SB -> F28P55x ADC | Comms 2x ISOW1044 + W5500 | Interlock: PCS_EN = GPIO AND WDOK -> K7/K8"
+	(text "Metering: 3x AMC3330 (phase V_R/V_S/V_T to common HGND) + 3x HTR 300-SB -> F28P55x ADC | Comms 2x ISOW1044 + W5500"
 		(exclude_from_sim no)
 		(at 25.4 30 0)
 		(effects

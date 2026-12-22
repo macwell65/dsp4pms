@@ -5317,20 +5317,20 @@
 		(uuid "27a6a0c2-7578-45ad-84da-b1b47af65aa3")
 	)
 	(no_connect
-		(at 387.35 106.68)
-		(uuid "9d2da635-1bf4-4c64-828a-9a7517bdfa12")
-	)
-	(no_connect
-		(at 387.35 109.22)
-		(uuid "8aeb5ff4-a400-4d09-9315-f92d31f5ca42")
-	)
-	(no_connect
 		(at 259.08 153.67)
 		(uuid "43f9f9ee-4d51-49d8-a743-bfe46560013f")
 	)
 	(no_connect
 		(at 259.08 66.04)
 		(uuid "5ccf1e42-fd6a-4a32-97f3-05b651312192")
+	)
+	(no_connect
+		(at 387.35 109.22)
+		(uuid "8aeb5ff4-a400-4d09-9315-f92d31f5ca42")
+	)
+	(no_connect
+		(at 387.35 106.68)
+		(uuid "9d2da635-1bf4-4c64-828a-9a7517bdfa12")
 	)
 	(no_connect
 		(at 124.46 81.28)
