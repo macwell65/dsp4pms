@@ -191,4 +191,15 @@
 		(uuid "47489afa-b326-4d86-b606-475274766ce6")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D/Fuse_2410_6125Metric_Littelfuse_NANO2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

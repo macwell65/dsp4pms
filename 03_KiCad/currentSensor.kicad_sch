@@ -1925,6 +1925,107 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "pmsDsp:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "pmsDsp:TestPoint_Keystone_5000-5004_Miniature"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "PCC hall sensors HTR 300-SB x3 (+15 I 0V -15)"
 		(exclude_from_sim no)
@@ -2047,6 +2148,12 @@
 		(uuid "1ab5c804-5b67-4518-b26b-e947cced7889")
 	)
 	(junction
+		(at 232.41 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ad36763-3e5f-4392-b9e5-655772d9ecf8")
+	)
+	(junction
 		(at 55.88 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2069,6 +2176,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30d4b559-f7e7-4c57-938b-ae8da4f83f60")
+	)
+	(junction
+		(at 233.68 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30ec6d30-0f13-45d3-b2cd-a5e11130e39d")
 	)
 	(junction
 		(at 184.15 265.43)
@@ -2191,6 +2304,12 @@
 		(uuid "958d0210-1dde-401e-bb52-46be38ecf28b")
 	)
 	(junction
+		(at 227.33 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9d49eb97-42b0-4452-bd5c-82b4961fe3cd")
+	)
+	(junction
 		(at 157.48 250.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2245,6 +2364,12 @@
 		(uuid "e558c2dd-ef80-4c50-86ec-ee3990213e8a")
 	)
 	(junction
+		(at 86.36 185.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5e54dbb-159f-40eb-a94d-11d2ca5b139c")
+	)
+	(junction
 		(at 182.88 186.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2274,6 +2399,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 38.1) (xy 241.3 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0176dbd1-a050-422c-a82c-dbbbf6ddfdcd")
+	)
+	(wire
+		(pts
 			(xy 135.89 123.19) (xy 130.81 123.19)
 		)
 		(stroke
@@ -2281,6 +2416,16 @@
 			(type default)
 		)
 		(uuid "0190e627-35a1-4f85-baa3-8d8d15bebd30")
+	)
+	(wire
+		(pts
+			(xy 227.33 48.26) (xy 227.33 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04470b16-3088-43d7-8214-35e76f7911ad")
 	)
 	(wire
 		(pts
@@ -2594,6 +2739,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 35.56) (xy 232.41 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2756bddd-3707-430f-81eb-2469f079a9f8")
+	)
+	(wire
+		(pts
 			(xy 143.51 189.23) (xy 157.48 189.23)
 		)
 		(stroke
@@ -2711,6 +2866,16 @@
 			(type default)
 		)
 		(uuid "3554efbc-e207-4724-b3f5-cf1606547316")
+	)
+	(wire
+		(pts
+			(xy 233.68 64.77) (xy 233.68 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "364eb2ab-0f83-4336-a1ee-077d9a364700")
 	)
 	(wire
 		(pts
@@ -3164,7 +3329,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 38.1) (xy 241.3 38.1)
+			(xy 146.05 38.1) (xy 232.41 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3444,6 +3609,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 50.8) (xy 238.76 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab61d1ed-760d-41a9-bc3c-ef18809dcce2")
+	)
+	(wire
+		(pts
 			(xy 55.88 182.88) (xy 45.72 182.88)
 		)
 		(stroke
@@ -3504,7 +3679,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 185.42) (xy 88.9 185.42)
+			(xy 83.82 185.42) (xy 86.36 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3514,7 +3689,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 50.8) (xy 238.76 50.8)
+			(xy 222.25 50.8) (xy 227.33 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3584,7 +3759,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 64.77) (xy 241.3 64.77)
+			(xy 219.71 64.77) (xy 233.68 64.77)
 		)
 		(stroke
 			(width 0)
@@ -3754,6 +3929,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 181.61) (xy 86.36 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e46083c4-6de9-4ed5-b628-1a898b203392")
+	)
+	(wire
+		(pts
 			(xy 35.56 109.22) (xy 38.1 109.22)
 		)
 		(stroke
@@ -3761,6 +3946,16 @@
 			(type default)
 		)
 		(uuid "e468e4df-f370-46f1-a35a-3bad9b1b5859")
+	)
+	(wire
+		(pts
+			(xy 86.36 185.42) (xy 88.9 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4935bfd-7de0-4bcc-bc55-f297a27a9be6")
 	)
 	(wire
 		(pts
@@ -3861,6 +4056,16 @@
 			(type default)
 		)
 		(uuid "ff26d263-57df-42f8-82eb-dccfb30348d3")
+	)
+	(wire
+		(pts
+			(xy 233.68 64.77) (xy 241.3 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff2ca0b9-c6a9-4feb-af02-7f82eabb9e69")
 	)
 	(global_label "+15V_S"
 		(shape passive)
@@ -8000,6 +8205,96 @@
 		)
 	)
 	(symbol
+		(lib_id "pmsDsp:TestPoint")
+		(at 233.68 67.31 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "80ced4ff-f313-4122-b442-54478e4b044e")
+		(property "Reference" "TP8"
+			(at 235.204 71.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "-15V"
+			(at 235.204 69.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "pmsDsp:TestPoint_Keystone_5000-5004_Miniature"
+			(at 233.68 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 233.68 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "Keystone 5000 (red) / 5001 (black)"
+			(at 233.68 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51b57e70-1281-42c3-95a5-831ffef218ca")
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/a5bec149-4f49-47f3-8e6f-ed56c15d495a"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "pmsDsp:TLV9061xDBV")
 		(at 170.18 120.65 0)
 		(unit 1)
@@ -8095,6 +8390,95 @@
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/a5bec149-4f49-47f3-8e6f-ed56c15d495a"
 					(reference "U23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "pmsDsp:TestPoint")
+		(at 232.41 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a88d752-04be-419c-8609-1ec9ff947d41")
+		(property "Reference" "TP7"
+			(at 233.934 30.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+15V"
+			(at 233.934 32.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "pmsDsp:TestPoint_Keystone_5000-5004_Miniature"
+			(at 232.41 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "Keystone 5000 (red) / 5001 (black)"
+			(at 232.41 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "387b5b83-87b8-40f1-b5c7-23c899932c6a")
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/a5bec149-4f49-47f3-8e6f-ed56c15d495a"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -9230,6 +9614,95 @@
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/a5bec149-4f49-47f3-8e6f-ed56c15d495a"
 					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "pmsDsp:TestPoint")
+		(at 86.36 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bcfd6027-5d07-4c18-94b3-02d38025a5b8")
+		(property "Reference" "TP13"
+			(at 87.884 177.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VMID"
+			(at 87.884 179.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "pmsDsp:TestPoint_Keystone_5000-5004_Miniature"
+			(at 86.36 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "Keystone 5000 (red) / 5001 (black)"
+			(at 86.36 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9e2e63cd-b517-47ee-a353-229135d01c11")
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/a5bec149-4f49-47f3-8e6f-ed56c15d495a"
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -11212,6 +11685,95 @@
 			(project "DualESS_PMS"
 				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/a5bec149-4f49-47f3-8e6f-ed56c15d495a"
 					(reference "#PWR05008")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "pmsDsp:TestPoint")
+		(at 227.33 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc85e1be-0322-45cd-ba9f-4cca73f3e64a")
+		(property "Reference" "TP9"
+			(at 228.854 43.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "S-GND"
+			(at 228.854 45.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "pmsDsp:TestPoint_Keystone_5000-5004_Miniature"
+			(at 227.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 227.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "Keystone 5000 (red) / 5001 (black)"
+			(at 227.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd7ac446-4857-419a-8e59-fc2ba992e0b0")
+		)
+		(instances
+			(project "DualESS_PMS"
+				(path "/08cda78c-8bc6-4ff1-9224-849cea90accf/a5bec149-4f49-47f3-8e6f-ed56c15d495a"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
