@@ -1,7 +1,0 @@
-(sym_lib_table
-	(version 7)
-	(lib (name "PMS") (type "KiCad") (uri "${KIPRJMOD}/PMS.kicad_sym") (options "") (descr "PMS custom"))
-	(lib (name "pmsDspSym") (type "KiCad") (uri "${KIPRJMOD}/pmsDspSym.kicad_sym") (options "") (descr ""))
-	(lib (name "pmsDspSym") (type "KiCad") (uri "${KIPRJMOD}/pmsDspSym.kicad_sym") (options "") (descr ""))
-	(lib (name "pmsDsp") (type "KiCad") (uri "${KIPRJMOD}/pmsDsp.kicad_sym") (options "") (descr ""))
-)
