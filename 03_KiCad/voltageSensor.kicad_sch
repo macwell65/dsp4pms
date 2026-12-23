@@ -2089,7 +2089,7 @@
 		)
 		(uuid "a9ec78d9-00d1-42b7-8a23-8676acc555c5")
 	)
-	(text "Line-to-line MOV (after fuses F2-F4, place next to fuses)"
+	(text "Line-to-line MOV (after fuses F1-F3, place next to fuses)"
 		(exclude_from_sim no)
 		(at 229.87 233.68 0)
 		(effects
@@ -6696,7 +6696,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1nF 0402"
+		(property "MPN" "CAP 1nF 50V X7R 0402"
 			(at 139.7 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -6788,7 +6788,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 298.45 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -6880,7 +6880,7 @@
 				)
 			)
 		)
-		(property "MPN" "RES 1k 0603 1%"
+		(property "MPN" "RES 680R 0603 1%"
 			(at 232.41 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7063,7 +7063,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 300.99 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8390,7 +8390,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1nF 0402"
+		(property "MPN" "CAP 1nF 50V X7R 0402"
 			(at 139.7 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -8438,7 +8438,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF/50V"
 			(at 134.62 128.016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8482,7 +8482,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0603"
+		(property "MPN" "CAP 100nF 50V X7R 0603"
 			(at 132.08 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -8833,7 +8833,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1nF 0402"
+		(property "MPN" "CAP 1nF 50V X7R 0402"
 			(at 139.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -9184,7 +9184,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 190.5 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -9456,7 +9456,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 223.52 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9548,7 +9548,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1uF 0603"
+		(property "MPN" "CAP 1uF 25V X7R 0603"
 			(at 212.09 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -9974,7 +9974,7 @@
 				)
 			)
 		)
-		(property "MPN" "RES 1k 0603 1%"
+		(property "MPN" "RES 680R 0603 1%"
 			(at 232.41 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -10066,7 +10066,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1uF 0603"
+		(property "MPN" "CAP 1uF 25V X7R 0603"
 			(at 132.08 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10441,7 +10441,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 190.5 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -10533,7 +10533,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1nF 0402"
+		(property "MPN" "CAP 1nF 50V X7R 0402"
 			(at 204.47 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -10949,7 +10949,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 190.5 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -11313,7 +11313,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1nF 0402"
+		(property "MPN" "CAP 1nF 50V X7R 0402"
 			(at 139.7 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -11405,7 +11405,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1nF 0402"
+		(property "MPN" "CAP 1nF 50V X7R 0402"
 			(at 139.7 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11604,7 +11604,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 300.99 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -11696,7 +11696,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1uF 0603"
+		(property "MPN" "CAP 1uF 25V X7R 0603"
 			(at 132.08 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -11788,7 +11788,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 200.66 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11880,7 +11880,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 222.25 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12233,7 +12233,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 223.52 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -12952,7 +12952,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1uF 0603"
+		(property "MPN" "CAP 1uF 25V X7R 0603"
 			(at 212.09 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -13228,7 +13228,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 365.76 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -13502,7 +13502,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1uF 0603"
+		(property "MPN" "CAP 1uF 25V X7R 0603"
 			(at 132.08 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -13684,7 +13684,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1uF 0603"
+		(property "MPN" "CAP 1uF 25V X7R 0603"
 			(at 212.09 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -15035,7 +15035,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF/50V"
 			(at 138.43 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15079,7 +15079,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0603"
+		(property "MPN" "CAP 100nF 50V X7R 0603"
 			(at 132.08 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -15338,7 +15338,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 353.06 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -16336,7 +16336,7 @@
 				)
 			)
 		)
-		(property "MPN" "RES 1k 0603 1%"
+		(property "MPN" "RES 680R 0603 1%"
 			(at 232.41 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -16884,7 +16884,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1nF 0402"
+		(property "MPN" "CAP 1nF 50V X7R 0402"
 			(at 204.47 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -17010,7 +17010,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF/50V"
 			(at 138.176 56.896 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17054,7 +17054,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0603"
+		(property "MPN" "CAP 100nF 50V X7R 0603"
 			(at 132.08 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -17146,7 +17146,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1nF 0402"
+		(property "MPN" "CAP 1nF 50V X7R 0402"
 			(at 139.7 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -17736,7 +17736,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 378.46 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -18423,7 +18423,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1nF 0402"
+		(property "MPN" "CAP 1nF 50V X7R 0402"
 			(at 203.2 39.37 0)
 			(hide yes)
 			(show_name no)

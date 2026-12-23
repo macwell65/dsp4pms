@@ -2063,7 +2063,7 @@
 		)
 		(uuid "5c11277f-d91b-4c7b-93c8-d106a1aa2627")
 	)
-	(text "AMC3330 DIAG (open-drain, wired-OR)"
+	(text "AMC3330 DIAG (open-drain, per phase)"
 		(exclude_from_sim no)
 		(at 38.1 218.44 0)
 		(effects
@@ -5909,7 +5909,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF/50V 0603"
+		(property "MPN" "CAP 100nF 50V X7R 0603"
 			(at 72.39 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6519,7 +6519,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF/50V 0603"
+		(property "MPN" "CAP 100nF 50V X7R 0603"
 			(at 339.09 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -6611,7 +6611,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 1uF X7R 0603 16V"
+		(property "MPN" "CAP 1uF 25V X7R 0603"
 			(at 45.72 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -7310,7 +7310,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF/50V 0603"
+		(property "MPN" "CAP 100nF 50V X7R 0603"
 			(at 300.99 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -7582,7 +7582,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF/50V 0603"
+		(property "MPN" "CAP 100nF 50V X7R 0603"
 			(at 326.39 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -8719,7 +8719,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF/50V 0603"
+		(property "MPN" "CAP 100nF 50V X7R 0603"
 			(at 313.69 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -9334,7 +9334,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 288.29 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -10090,7 +10090,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF 0402"
+		(property "MPN" "CAP 100nF 16V X7R 0402"
 			(at 175.26 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10889,7 +10889,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF/50V 0603"
+		(property "MPN" "CAP 100nF 50V X7R 0603"
 			(at 175.26 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -10981,7 +10981,7 @@
 				)
 			)
 		)
-		(property "MPN" "CAP 100nF/50V 0603"
+		(property "MPN" "CAP 100nF 50V X7R 0603"
 			(at 177.8 58.42 0)
 			(hide yes)
 			(show_name no)
