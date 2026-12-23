@@ -1,0 +1,178 @@
+(footprint "RV_Disc_D15.5mm_W6.4mm_P7.5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TDK SIOV S14K460 disc varistor, w max 15.5 mm, th max 6.4 mm, h max 19 mm, lead spacing 7.5 mm, lead offset 2.8 mm, lead dia 0.8 mm")
+	(tags "varistor MOV SIOV S14")
+	(property "Reference" "REF**"
+		(at 3.75 -3 0)
+		(layer "F.SilkS")
+		(uuid "041830ba-7487-4c6d-b18e-9c25f0f34510")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "S14K460"
+		(at 3.75 6 0)
+		(layer "F.Fab")
+		(uuid "b59b28bd-d664-403f-a4c0-537bb767b7db")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 3.75 1.4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "04cf844f-6429-4d5c-bca8-53c71e9d7d56")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 3.75 1.4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d62458b-b239-4da1-9736-b1dc72c2a01f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.12 -1.92)
+		(end 11.62 -1.92)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "13d073cf-c7b4-4395-a3cd-8f1e88f5fb80")
+	)
+	(fp_line
+		(start 11.62 -1.92)
+		(end 11.62 4.72)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dd32b050-07d6-4d2a-8286-d93f6cac9910")
+	)
+	(fp_line
+		(start 11.62 4.72)
+		(end -4.12 4.72)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b6c6af14-7da6-4a64-b437-dca91f02523c")
+	)
+	(fp_line
+		(start -4.12 4.72)
+		(end -4.12 -1.92)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "52e4416a-b6c0-4248-8a67-4b0bcb0c9f28")
+	)
+	(fp_line
+		(start -4.25 -2.05)
+		(end 11.75 -2.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "899ddc83-c5e9-4fe8-931c-0a19cd2921aa")
+	)
+	(fp_line
+		(start 11.75 -2.05)
+		(end 11.75 4.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "914a57cb-b35f-49fa-8e96-5579977d0459")
+	)
+	(fp_line
+		(start 11.75 4.85)
+		(end -4.25 4.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fb77cf4c-c8a6-44e4-b344-d5ecb028f59c")
+	)
+	(fp_line
+		(start -4.25 4.85)
+		(end -4.25 -2.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f00d9916-50a4-4d5c-8486-00b8e6cdac0c")
+	)
+	(fp_line
+		(start -4.0 -1.8)
+		(end 11.5 -1.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2602835f-7be6-4a34-b7ce-c54d5a220091")
+	)
+	(fp_line
+		(start 11.5 -1.8)
+		(end 11.5 4.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c6cb1e0e-176b-4add-9ea0-08fd8c134877")
+	)
+	(fp_line
+		(start 11.5 4.6)
+		(end -4.0 4.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0bc30ecc-772a-41cf-9573-8fede9e21ca8")
+	)
+	(fp_line
+		(start -4.0 4.6)
+		(end -4.0 -1.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "83a79acc-9917-433f-81a0-a0afdd68d074")
+	)
+	(pad "1" thru_hole rect (at 0 0) (size 2.2 2.2) (drill 1.1) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (uuid "0081b645-cb6f-44a2-b3ec-482c091cc235"))
+	(pad "2" thru_hole circle (at 7.5 2.8) (size 2.2 2.2) (drill 1.1) (layers "*.Cu" "*.Mask") (remove_unused_layers no) (uuid "684ffc68-efd5-46b9-8c4a-6b2cbb6b2a6c"))
+	(embedded_fonts no)
+)
