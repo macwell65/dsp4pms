@@ -760,8 +760,8 @@
 			(uuid "07843e04-b80e-4769-8ccb-9e6d70a0eb95")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -968,7 +968,7 @@
 	(footprint "pmsDsp:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "0403e8da-f0a4-4d13-a231-98b51485c70d")
-		(at 219.4 96.5 180)
+		(at 223 98 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R12"
@@ -1194,8 +1194,8 @@
 			(uuid "8aa1177e-b65f-4fe4-9356-2adf68c88e72")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -2129,8 +2129,8 @@
 			(uuid "f3221b4f-b911-49cc-8dd5-b4bce52b62df")
 			(effects
 				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -4627,8 +4627,8 @@
 			(uuid "e865bb8e-c302-4e48-bcfa-4a9652cecf40")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -5062,8 +5062,8 @@
 			(uuid "87449b72-700b-4189-a9bf-56920b6dc5c7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -5551,8 +5551,8 @@
 			(uuid "f0b87159-0d4a-401e-8d93-5c064caf31ca")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -6255,8 +6255,8 @@
 			(uuid "de4b94fa-0abd-4413-831d-20cd5d2b31e4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -6780,8 +6780,8 @@
 			(uuid "ed594955-920b-4d4c-b045-b7cddb4b718a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -7019,8 +7019,8 @@
 			(uuid "756fd86e-f365-45b5-9f7d-b0fbab453b0a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -8388,8 +8388,8 @@
 			(uuid "30c07d01-894f-4d95-90fe-ebd97c82d315")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -9451,8 +9451,8 @@
 			(uuid "efc118cf-8a0c-479f-acbf-87d1c2b72530")
 			(effects
 				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -10228,8 +10228,8 @@
 			(uuid "74dd7722-88d9-4ab4-96e9-bf5b11a0a01c")
 			(effects
 				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -11005,8 +11005,8 @@
 			(uuid "13fa0fa5-9826-49d2-8138-ad624515aa98")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -11439,8 +11439,8 @@
 			(uuid "1c4ad54f-38ad-4ac7-a6c2-c22edae1e5d5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -11559,8 +11559,8 @@
 			(uuid "d9bcf25f-150a-47f8-abd6-a8aaea792765")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -14065,8 +14065,8 @@
 			(uuid "b4e26e91-803b-4fd0-aa31-aec84f40c2b3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -15618,8 +15618,8 @@
 			(uuid "0b33a44e-5b9b-4bc5-836b-7ce5ab07876d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -15835,8 +15835,8 @@
 			(uuid "4c6bffe4-87d3-443a-b3a4-9519da988a1e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -16172,8 +16172,8 @@
 			(uuid "35886d01-e3ff-446a-b3d6-1f9ef41cc6a1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -17258,8 +17258,8 @@
 			(uuid "9c97e4e8-baa2-44d1-893f-ae2bf3e8083a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -17669,8 +17669,8 @@
 			(uuid "cdae26cb-bd25-4afc-9601-49b6f93bb3be")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -17959,8 +17959,8 @@
 			(uuid "3dde1f57-22dd-4e67-ac5e-73bdf0584f1f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -18894,8 +18894,8 @@
 			(uuid "8fca6368-93b6-4d32-8927-3bf74d9fd259")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -19232,8 +19232,8 @@
 			(uuid "2179ac11-0913-4c6b-bc8d-b1c343bab62b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -20846,8 +20846,8 @@
 			(uuid "1a92b086-e941-411b-8bc9-eb75441f0229")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -21324,8 +21324,8 @@
 			(uuid "f16ec32b-b2cc-49dc-bcc9-2bb9f4c1fd05")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -21749,7 +21749,7 @@
 	(footprint "pmsDsp:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "4331fcb2-3144-455c-a2cb-049de41c7131")
-		(at 219.4 99.1 180)
+		(at 223 101 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R11"
@@ -21966,7 +21966,7 @@
 	(footprint "pmsDsp:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "4333514f-2218-4057-957d-9fd83026b8c3")
-		(at 219.4 109.2)
+		(at 208 110)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C24"
@@ -22409,8 +22409,8 @@
 			(uuid "a6d4f844-dc69-4676-97fc-462cdb63ef9e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -22830,8 +22830,8 @@
 			(uuid "f2921796-864a-423b-87d1-c6a134bba21e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -23046,8 +23046,8 @@
 			(uuid "b5ba3d34-a1f0-46ce-b3fe-6dc1cd5f7eb4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -23503,8 +23503,8 @@
 			(uuid "d4ef352e-2b2c-42eb-a3eb-d7031dce2f58")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -24132,8 +24132,8 @@
 			(uuid "93beb707-7c13-41a4-8dae-18bd611fa46b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -24588,8 +24588,8 @@
 			(uuid "fe81020a-7bd8-483c-b0e1-9d3161170771")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -25893,8 +25893,8 @@
 			(uuid "aebb5b77-e290-40ca-91cd-3e0bd670b3d3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -26401,8 +26401,8 @@
 			(uuid "2c34e72a-ee92-4f8c-b704-c0a39d6c949e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -28205,8 +28205,8 @@
 			(uuid "1f61de41-6e8a-4a4c-ac16-adc5e50dad7d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -29598,8 +29598,8 @@
 			(uuid "c6a2a600-5f1d-4f6f-a1a8-e72205a06748")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -31568,7 +31568,7 @@
 	(footprint "pmsDsp:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "5bd6a117-3149-456e-bfdf-3ed6fb5dfb05")
-		(at 219.4 106.7)
+		(at 223 104)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C25"
@@ -31794,8 +31794,8 @@
 			(uuid "428c8496-fe8c-40e9-9f41-a823dfbf4d83")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -32228,8 +32228,8 @@
 			(uuid "ae0fc806-94ee-42bb-aa5a-e3436bca98a3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -32676,8 +32676,8 @@
 			(uuid "625356c0-e3c8-4727-a6e0-9209a8d95680")
 			(effects
 				(font
-					(size 1.27 1.27)
-					(thickness 0.254)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -33649,8 +33649,8 @@
 			(uuid "63c1c5b9-7f7d-4fba-ba2f-9dc682ed8e80")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -34615,8 +34615,8 @@
 			(uuid "503f5f58-3769-4f27-9122-66e0fbfd4dc3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -35290,8 +35290,8 @@
 			(uuid "9d749eb2-c894-41d7-98a4-ad0aff9dd43c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -35715,8 +35715,8 @@
 			(uuid "c7ee7389-ec11-42fc-a04e-af5e5a915e19")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -36996,8 +36996,8 @@
 			(uuid "43bc3043-3f82-48e4-9c27-e4c714d26dc1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -37213,8 +37213,8 @@
 			(uuid "9004e1e2-47ce-48ae-8f1a-36256439273d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -37430,8 +37430,8 @@
 			(uuid "e47e702b-471d-4d01-9f60-b598ef08ebbc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -37720,8 +37720,8 @@
 			(uuid "fdd125d3-9ea8-4e62-8b02-3145ef4ef202")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -38740,8 +38740,8 @@
 			(uuid "afedeb60-e87e-4cce-8826-e3d2822d0d0c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -39175,8 +39175,8 @@
 			(uuid "f52c3e9a-beec-4272-bfa3-dbd98f7f73f7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -41118,8 +41118,8 @@
 			(uuid "1f607550-5010-4cb1-a3b2-03e703a7d1fb")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -41575,8 +41575,8 @@
 			(uuid "1d950b91-6f2a-41a4-9471-a6214b291d74")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -42063,8 +42063,8 @@
 			(uuid "0ffff5c4-14b1-4006-8c88-e72dbe10b201")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -42353,8 +42353,8 @@
 			(uuid "95c76fc8-c6a8-457f-893a-1dfc16ccd919")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -43222,8 +43222,8 @@
 			(uuid "d2113d22-ce72-423e-87a1-f74b53721688")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -44154,7 +44154,7 @@
 	(footprint "pmsDsp:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "8692d800-3101-42a5-ba88-ebc80286fad1")
-		(at 223 109.2)
+		(at 232 112)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R28"
@@ -44380,8 +44380,8 @@
 			(uuid "401f6521-4233-4e0b-a906-1f2833fe43da")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -44596,8 +44596,8 @@
 			(uuid "69557b3c-b009-4fa5-b525-87622f026626")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -44826,8 +44826,8 @@
 			(uuid "99a2ff03-3a9b-4b96-bb68-a1f83d2b50d9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -45116,8 +45116,8 @@
 			(uuid "6039ff7a-9be6-4381-ab28-3d6f6e1f763b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -45564,8 +45564,8 @@
 			(uuid "6bde3eb1-5928-4ba7-a415-9e34472e93b3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -46434,8 +46434,8 @@
 			(uuid "5c57c6da-809b-48b9-be75-20e54503bda0")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -46673,8 +46673,8 @@
 			(uuid "1821aa2c-f4bf-4085-acbf-408bd578a0fc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -46912,8 +46912,8 @@
 			(uuid "7ef4c90c-1d5d-4f25-83fa-b5b520ed415e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -47542,7 +47542,7 @@
 	(footprint "pmsDsp:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "9736d2ae-d22f-45b6-8483-caf83d696161")
-		(at 226.6 106.7 180)
+		(at 223 110 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R29"
@@ -49487,8 +49487,8 @@
 			(uuid "ffe919bc-6479-4938-9e48-41671a117287")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -51124,8 +51124,8 @@
 			(uuid "23cc9fd3-ed68-4824-a3a0-bea763cbde48")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -51603,8 +51603,8 @@
 			(uuid "afe896c3-a734-41a7-a0d0-77db27f1d646")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -51819,8 +51819,8 @@
 			(uuid "38f66c58-9414-4041-8673-8dee4ed3efc0")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -52968,7 +52968,7 @@
 	(footprint "pmsDsp:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "aade78f6-a476-4071-8850-54135e7518fa")
-		(at 223 111.8)
+		(at 223 117)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R26"
@@ -53630,8 +53630,8 @@
 			(uuid "5775ccc2-cd9c-49b8-9d2a-7c1c526b80a1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -54132,8 +54132,8 @@
 			(uuid "1de54b30-b691-4431-8f78-5264a9360cb9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -54449,8 +54449,8 @@
 			(uuid "8cee6d70-d80b-431e-972f-4c3743d378da")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -54688,8 +54688,8 @@
 			(uuid "05e20eed-c649-4d3d-85f7-92890eda9ffb")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -55123,8 +55123,8 @@
 			(uuid "ce9470e3-0348-4403-a1c0-7bfdb544f82b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -57180,8 +57180,8 @@
 			(uuid "b3074347-3c50-46a6-8e25-39d18368e2d5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -57954,8 +57954,8 @@
 			(uuid "3440cf18-ff59-424a-963c-de2b49dbac97")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -58824,8 +58824,8 @@
 			(uuid "211ede6d-73a3-4266-89c4-25115c246d3c")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -59772,8 +59772,8 @@
 			(uuid "d0ea4384-84b9-4d0d-bb64-ecf0b0b180c1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -60100,7 +60100,7 @@
 	(footprint "pmsDsp:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c655e34d-987d-4de4-a4aa-6ed407a479b4")
-		(at 219.4 111.8)
+		(at 223 120.5)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C23"
@@ -61634,8 +61634,8 @@
 			(uuid "58a46d48-4320-4f20-afdd-4649019f83cc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -62916,8 +62916,8 @@
 			(uuid "918e79f9-58f5-4e6b-a86b-0629b601072d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -63206,8 +63206,8 @@
 			(uuid "63458efa-f69e-44d8-9353-698828d21e42")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -65233,8 +65233,8 @@
 			(uuid "a6f7e45c-629a-40cd-a340-d635bf6f9d6e")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -65885,8 +65885,8 @@
 			(uuid "3396ae98-be3b-484a-9a79-f8e389117381")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -66528,8 +66528,8 @@
 			(uuid "4381684d-7747-4018-a14a-647b84a6258a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -68413,8 +68413,8 @@
 			(uuid "838f19a8-999f-44a3-97c3-3c616dea9da5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -68533,8 +68533,8 @@
 			(uuid "5c5515f8-8afe-46ff-b5e6-6956409bf871")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -69088,8 +69088,8 @@
 			(uuid "b360ae76-4db8-460a-98de-6e6d6749604d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -70918,8 +70918,8 @@
 			(uuid "b3462d0d-6d32-4ea7-9333-dd6c7b3a08e8")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -71473,8 +71473,8 @@
 			(uuid "5c2b72c7-5a7c-44db-a460-5272c2beacd4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -72126,8 +72126,8 @@
 			(uuid "9b4fa704-7753-4c5f-a5ef-89f0ea7702e7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -72246,8 +72246,8 @@
 			(uuid "b2d5fa83-49ce-4a77-95df-64dab629bf5d")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -72680,8 +72680,8 @@
 			(uuid "34ff7e24-9632-4c0d-8afa-27ed0a04e1a4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -73578,8 +73578,8 @@
 			(uuid "eaff9998-c1c8-4833-ad4c-d3fba8db7f0b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -75461,8 +75461,8 @@
 			(uuid "0469c5a2-d3d5-4954-8462-effaacf86071")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -77482,7 +77482,7 @@
 	(footprint "pmsDsp:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "f42071e1-1c17-40d7-bb03-00d402b39653")
-		(at 226.6 111.8 180)
+		(at 223 114 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R25"
@@ -77925,8 +77925,8 @@
 			(uuid "7c7f1571-7c17-41bb-89f3-30f8212e9d2a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -78824,8 +78824,8 @@
 			(uuid "5e40d0df-c636-4b49-a513-f7f43b6335c5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -79597,8 +79597,8 @@
 			(uuid "3cca64c3-7cd4-43d1-945b-4cf7a7d4120b")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -79964,8 +79964,8 @@
 			(uuid "5aeb887d-6459-49ee-8723-4a2bddd402e8")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -80856,8 +80856,8 @@
 			(uuid "2f77d3ea-94a5-47e8-8a2c-6a38e267b129")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -81290,8 +81290,8 @@
 			(uuid "da2593c1-52ea-496d-9c08-11cb8920b3b7")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -81410,8 +81410,8 @@
 			(uuid "fb52bf1c-adbf-4185-9698-a0a398df6db6")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -81690,7 +81690,7 @@
 	(footprint "pmsDsp:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ffa082f3-8afd-4a7f-ba37-09bca96f1ee0")
-		(at 226.6 109.2 180)
+		(at 232 115 180)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R27"
@@ -81916,8 +81916,8 @@
 			(uuid "70b76664-4779-4493-adbb-decb1444faf5")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
